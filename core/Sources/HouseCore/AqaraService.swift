@@ -299,6 +299,69 @@ public final class AqaraService: DeviceService {
         onlineAt = Date()
     }
 
+    /// What Aqara lists for the account, for `HouseControl --diagnose-aqara`: every device with
+    /// its model, what House Control makes of it and the resources it reported. Reads only and
+    /// leaves out the tokens and keys.
+    /// `region`: ask another of Aqara's servers with the same sign-in (nothing is stored).
+    public func diagnose(region: String? = nil) async -> [String: Any] {
+        reload()
+        var probe = config
+        if let region { probe?.region = region }
+        var out: [String: Any] = ["region": probe?.region ?? "", "account": probe?.account ?? ""]
+        var list: [[String: Any]] = []
+        do {
+            for page in 1...40 {
+                let result = try await call("query.device.info", ["pageNum": page, "pageSize": 50], config: region == nil ? nil : probe,
+                                            renew: region == nil) as? [String: Any] ?? [:]
+                let data = result["data"] as? [[String: Any]] ?? []
+                list += data
+                out["totalCount"] = result["totalCount"]
+                if data.count < 50 { break }
+            }
+        } catch {
+            out["error"] = "query.device.info: \(error.localizedDescription)"
+            return out
+        }
+        // The homes and rooms the account has, two levels deep.
+        var positions: [[String: Any]] = []
+        if let top = try? await call("query.position.info", ["pageNum": 1, "pageSize": 50], config: region == nil ? nil : probe,
+                                     renew: false) as? [String: Any] {
+            for home in top["data"] as? [[String: Any]] ?? [] {
+                var entry: [String: Any] = ["name": home["positionName"] ?? "", "id": home["positionId"] ?? ""]
+                if let id = home["positionId"] as? String,
+                   let rooms = try? await call("query.position.info", ["parentPositionId": id, "pageNum": 1, "pageSize": 50],
+                                               config: region == nil ? nil : probe, renew: false) as? [String: Any] {
+                    entry["rooms"] = (rooms["data"] as? [[String: Any]] ?? []).map { $0["positionName"] ?? "" }
+                    // Devices asked for by position, in case the account-wide list leaves some out.
+                    var counts: [String: Any] = [:]
+                    for place in [home] + (rooms["data"] as? [[String: Any]] ?? []) {
+                        guard let pid = place["positionId"] as? String else { continue }
+                        let r = try? await call("query.device.info", ["positionId": pid, "pageNum": 1, "pageSize": 50],
+                                                config: region == nil ? nil : probe, renew: false) as? [String: Any]
+                        let models = (r?["data"] as? [[String: Any]] ?? []).map { "\($0["model"] ?? "") \($0["deviceName"] ?? "")" }
+                        counts[place["positionName"] as? String ?? pid] = models
+                    }
+                    entry["devicesByPosition"] = counts
+                }
+                positions.append(entry)
+            }
+        }
+        out["positions"] = positions
+        let dids = list.compactMap { $0["did"] as? String }
+        var values: [String: [String: String]] = [:]
+        do { values = try await resourceValues(dids.map { ($0, []) }) } catch { out["valuesError"] = error.localizedDescription }
+        out["devices"] = list.map { device -> [String: Any] in
+            let did = device["did"] as? String ?? ""
+            let model = device["model"] as? String ?? ""
+            let targets = AqaraMapper.targets(model: model, name: device["deviceName"] as? String ?? "", values: values[did] ?? [:])
+            return ["did": did, "model": model, "name": device["deviceName"] ?? "", "modelType": device["modelType"] ?? "",
+                    "state": device["state"] ?? "", "parentDid": device["parentDid"] ?? "",
+                    "houseControl": targets.map { "\($0.profile.kind.rawValue)\($0.suffix.map { " " + $0 } ?? "")" },
+                    "resources": values[did] ?? [:]]
+        }
+        return out
+    }
+
     private func positionNames(_ ids: [String]) async throws -> [String: String] {
         var out: [String: String] = [:]
         for chunk in stride(from: 0, to: ids.count, by: 50).map({ Array(ids[$0..<min($0 + 50, ids.count)]) }) {
