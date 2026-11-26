@@ -136,8 +136,8 @@ struct DevicesView: View {
                 VStack(alignment: .leading, spacing: 4) {
                     Text("Nothing connected yet").font(.system(size: 16.5, weight: .semibold)).foregroundStyle(Theme.text)
                     Text(AppModel.includesSmartLife
-                         ? String(localized: "Connect Smart Life, Home Assistant, Philips Hue, Homebridge or Apple Home in Settings first; their devices then appear here to choose from.")
-                         : String(localized: "Connect Home Assistant, Philips Hue, Homebridge or Apple Home in Settings first; their devices then appear here to choose from."))
+                         ? String(localized: "Connect Smart Life, Home Assistant, Philips Hue, Homebridge, Aqara or Apple Home in Settings first; their devices then appear here to choose from.")
+                         : String(localized: "Connect Home Assistant, Philips Hue, Homebridge, Aqara or Apple Home in Settings first; their devices then appear here to choose from."))
                         .font(.system(size: 14)).foregroundStyle(Theme.muted)
                         .fixedSize(horizontal: false, vertical: true)
                 }
@@ -235,7 +235,7 @@ struct DevicePicker: View {
                     option(nil, name: kind == "sensor" ? String(localized: "None — estimated", comment: "Thermometer picker: no thermometer, the temperature is estimated")
                                            : String(localized: "Not linked — simulated", comment: "Device picker: no real device"), detail: nil, symbol: "circle.dashed")
                 }
-                ForEach(["smartlife", "homeassistant", "hue", "homebridge", "homekit"], id: \.self) { service in
+                ForEach(["smartlife", "homeassistant", "hue", "homebridge", "aqara", "homekit"], id: \.self) { service in
                     let list = candidates.filter { $0.service == service }
                     if !list.isEmpty {
                         Section(ConnectionLook.title(service)) {

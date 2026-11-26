@@ -1,7 +1,7 @@
 import Foundation
 
 /// Everything between the UI and the real devices, shared by the Mac and the iPhone app:
-/// which platforms are connected (Smart Life, Home Assistant, Philips Hue, Homebridge, Apple Home),
+/// which platforms are connected (Smart Life, Home Assistant, Philips Hue, Homebridge, Aqara, Apple Home),
 /// which device of the plan is linked to which real device, sending the changes made in
 /// the panel and reading the devices' state back.
 @MainActor
@@ -12,10 +12,11 @@ public final class DeviceHub {
     public let homeAssistant: HomeAssistantService
     public let hue: HueService
     public let homebridge: HomebridgeService
+    public let aqara: AqaraService
     /// Apple Home: HomeKit itself on the iPhone, the iPhone's catalog on the Mac.
     public let homeKit: DeviceService
     /// The platforms other than Smart Life, by the id a plan's `link.service` uses.
-    public var services: [DeviceService] { [homeAssistant, hue, homebridge, homeKit] }
+    public var services: [DeviceService] { [homeAssistant, hue, homebridge, aqara, homeKit] }
     private func service(_ id: String) -> DeviceService? { services.first { $0.id == id } }
     /// Smart Life when it is part of this build and signed in.
     private var connectedCloud: LinkedCloud? { cloud?.isConnected == true ? cloud : nil }
@@ -41,7 +42,7 @@ public final class DeviceHub {
     public var onStale: (() -> Void)?
 
     /// `secret(name)` is where a platform's credentials are kept ("smartlife", "homeassistant",
-    /// "hue", "homebridge"); by default `<name>.json` in `directory`, readable by its user only. `homeKit`
+    /// "hue", "homebridge", "aqara"); by default `<name>.json` in `directory`, readable by its user only. `homeKit`
     /// is HomeKit on the iPhone; without one, Apple Home is the catalog a paired iPhone sent.
     /// `cloud` makes the Smart Life client (`SmartLifePlatform.init` where it is built in).
     public init(directory: URL, secret: ((String) -> SecretStore)? = nil, homeKit: DeviceService? = nil,
@@ -53,12 +54,22 @@ public final class DeviceHub {
         homeAssistant = HomeAssistantService(vault: vault("homeassistant"))
         hue = HueService(vault: vault("hue"))
         homebridge = HomebridgeService(vault: vault("homebridge"))
+        aqara = AqaraService(vault: vault("aqara"))
         self.homeKit = homeKit ?? RemoteCatalogService(id: "homekit", title: "Apple Home",
                                                        file: directory.appendingPathComponent("homekit-devices.json"))
         for service in services {
             service.onChange = { [weak self] in self?.scheduleRefresh() }
         }
+        // Renewing Aqara's tokens may retire the ones a paired device holds: share the new ones.
+        aqara.onRenewed = { [weak self] in
+            self?.stamp("aqara")
+            self?.onConnectionsRenewed?()
+        }
     }
+
+    /// Called after a platform renewed its credentials by itself (Aqara's tokens), so the
+    /// owner can send the shareable connections to its paired devices again.
+    public var onConnectionsRenewed: (() -> Void)?
 
     /// Changes reported by a platform arrive in bursts: one read for all of them.
     private func scheduleRefresh() {
@@ -207,7 +218,7 @@ public final class DeviceHub {
         return merged
     }
 
-    /// Home Assistant, Hue, Homebridge and Apple Home, each asked once for all of its linked devices.
+    /// Home Assistant, Hue, Homebridge, Aqara and Apple Home, each asked once for all of its linked devices.
     private func pollServices() async -> [String: Any]? {
         var wanted: [String: Set<String>] = [:]
         for link in serviceLinks.values {
@@ -280,7 +291,7 @@ public final class DeviceHub {
 
     /// The platforms whose connection travels between paired devices. (Apple Home is the
     /// phone's own; a Smart Life session cannot be shared, Tuya rotates its tokens.)
-    public static let shareablePlatforms = ["homeassistant", "hue", "homebridge"]
+    public static let shareablePlatforms = ["homeassistant", "hue", "homebridge", "aqara"]
 
     /// When each shareable platform was last connected or disconnected on this device, or
     /// adopted from another one: the newer side wins when two devices disagree.
@@ -299,6 +310,7 @@ public final class DeviceHub {
         case "homeassistant": homeAssistant.shareable
         case "hue": hue.shareable
         case "homebridge": homebridge.shareable
+        case "aqara": aqara.shareable
         default: nil
         }
     }
@@ -322,7 +334,18 @@ public final class DeviceHub {
         stamp("homebridge")
     }
 
-    /// Disconnects a platform; for Home Assistant, Hue and Homebridge the paired devices follow.
+    /// Asks Aqara to send a sign-in code to the account in `credentials`.
+    public func requestAqaraCode(_ credentials: AqaraService.Credentials) async throws {
+        try await aqara.requestCode(credentials)
+    }
+
+    /// Signs in to Aqara with the code it sent.
+    public func connectAqara(_ credentials: AqaraService.Credentials, code: String) async throws {
+        try await aqara.signIn(credentials, code: code)
+        stamp("aqara")
+    }
+
+    /// Disconnects a platform; for Home Assistant, Hue, Homebridge and Aqara the paired devices follow.
     public func disconnect(service id: String) {
         services.first { $0.id == id }?.disconnect()
         if Self.shareablePlatforms.contains(id) { stamp(id) }
@@ -334,8 +357,8 @@ public final class DeviceHub {
         stamps = all
     }
 
-    /// This device's Home Assistant, Hue and Homebridge connections for its paired devices: the
-    /// address and token / bridge key / sign-in plus when they were set, or `removed` after a disconnect.
+    /// This device's Home Assistant, Hue, Homebridge and Aqara connections for its paired devices: the
+    /// address and token / bridge key / sign-in / Aqara project and tokens plus when they were set, or `removed` after a disconnect.
     public var shareableConnections: [String: Any] {
         let known = stamps
         var out: [String: Any] = [:]
@@ -372,6 +395,8 @@ public final class DeviceHub {
                 homeAssistant.adopt(incoming)
             } else if id == "homebridge" {
                 homebridge.adopt(incoming)
+            } else if id == "aqara" {
+                aqara.adopt(incoming)
             } else {
                 hue.adopt(incoming)
             }

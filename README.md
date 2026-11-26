@@ -6,7 +6,7 @@
 
 <p align="center">
   Your home as a live 3D model — in the Mac's menu bar, around its notch and on your iPhone —<br>
-  controlling its lights, plugs and air conditioners through Smart Life, Home Assistant, Philips Hue, Homebridge and Apple Home.
+  controlling its lights, plugs and air conditioners through Smart Life, Home Assistant, Philips Hue, Homebridge, Aqara and Apple Home.
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 - **Scenes.** One tap sets every light and AC — "Cozy", "Movie", "Night", or your own.
 - **A visual editor.** Draw the rooms, drop in furniture, place lamps and ACs, and link each one to a real device.
 - **Your devices, wherever they live.** Smart Life / Tuya, Home Assistant (and the thousands of brands it runs),
-  Philips Hue, Homebridge (and every plugin you run in it) and Apple Home — mixed freely in one home. A smart plug
+  Philips Hue, Homebridge (and every plugin you run in it), Aqara and Apple Home — mixed freely in one home. A smart plug
   can look like the lamp it powers or like an outlet on the wall. See [Connect real devices](#connect-real-devices).
 - **An island around the notch.** Rest the pointer on the MacBook's notch and a small live model of the home drops
   out of it, with scenes and every device one click away. See [The island](#the-island).
@@ -363,13 +363,14 @@ Right-click the icon → **Edit Home… → Connections**, and connect what you 
 | **Home Assistant** | Found on your network by itself; paste a long-lived access token | [docs/connections.md](docs/connections.md#home-assistant) |
 | **Philips Hue** | Found on your network by itself; press the button on the bridge | [docs/connections.md](docs/connections.md#philips-hue) |
 | **Homebridge** | Found on your network by itself; sign in as on its web page | [docs/connections.md](docs/connections.md#homebridge) |
+| **Aqara** | Your free project's keys from developer.aqara.com, then a code Aqara emails or texts you | [docs/connections.md](docs/connections.md#aqara) |
 | **Apple Home** | Allow access on your iPhone; its devices are listed on the Mac for linking | [docs/connections.md](docs/connections.md#apple-home) |
 
 Then select a lamp or an AC on the plan, choose its device under **Real device** (lamps take over what the
 device can do), and press **Save & apply**. From then on the panel controls the real device. Changes made
-elsewhere show up at once from Home Assistant, Hue and Homebridge, and within 12 seconds from Smart Life.
+elsewhere show up at once from Home Assistant, Hue and Homebridge, and within 12 seconds from Smart Life and Aqara.
 
-Your iPhone receives the Home Assistant, Hue and Homebridge connections from the Mac with the floor plan, and switches
+Your iPhone receives the Home Assistant, Hue, Homebridge and Aqara connections from the Mac with the floor plan, and switches
 Apple Home devices itself. Why there is no Google Home or Alexa yet, and how to get Tuya devices into Apple Home:
 [docs/connections.md](docs/connections.md). No hardware at hand? [`tools/lab`](tools/lab/README.md) has pretend
 versions of Home Assistant, a Hue Bridge, Homebridge and a HomeKit bridge.
@@ -377,7 +378,7 @@ versions of Home Assistant, a Hue Bridge, Homebridge and a HomeKit bridge.
 ## Privacy
 
 House Control talks to the platforms you connect — Tuya's servers for Smart Life, your own Home Assistant,
-your Hue Bridge, your Homebridge, Apple Home on the iPhone — and to nothing else. There is no telemetry and no backend of its own.
+your Hue Bridge, your Homebridge, Aqara's servers for Aqara, Apple Home on the iPhone — and to nothing else. There is no telemetry and no backend of its own.
 The one exception is yours to switch on: [AI Access](#ai-access) opens a Cloudflare tunnel to your Mac while it is on.
 
 Everything personal stays in `~/Library/Application Support/HouseControl/` on your Mac:
@@ -391,6 +392,7 @@ Everything personal stays in `~/Library/Application Support/HouseControl/` on yo
 | `homeassistant.json` | Your Home Assistant's address and access token. Mode `600` |
 | `hue.json` | Your Hue Bridge's address, the key it issued and its certificate's fingerprint. Mode `600` |
 | `homebridge.json` | Your Homebridge UI's address, user name, password and session token. Mode `600` |
+| `aqara.json` | Your Aqara developer project's App ID, Key ID and App Key, the account and its tokens. Mode `600` |
 | `homekit-devices.json` | The Apple Home devices your iPhone listed for the editor: names and ids |
 | `events.log` | Commands sent to real devices and the cloud's answers. No tokens |
 | `sync.json` | The key your paired iPhones use. Only there once you paired one. Mode `600` |
@@ -400,7 +402,7 @@ None of these are part of this repository, and the build does not embed them in 
 **Sign out** in the editor deletes `smartlife.json`. Deleting the folder resets the app to the demo plan.
 
 On the iPhone the floor plan lives in the app's own folder, and the Smart Life session, the pairing key and the
-Home Assistant, Hue and Homebridge connections the Mac shared live in the Keychain.
+Home Assistant, Hue, Homebridge and Aqara connections the Mac shared live in the Keychain.
 
 ## Development
 

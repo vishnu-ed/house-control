@@ -2413,6 +2413,64 @@
         }
       }
     },
+    "Account" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konto"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Λογαριασμός"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuenta"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compte"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Account"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アカウント"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Аккаунт"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hesap"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "帳號"
+          }
+        }
+      }
+    },
     "Add" : {
       "comment" : "Add devices: button with nothing picked yet",
       "localizations" : {
@@ -3592,6 +3650,181 @@
         }
       }
     },
+    "Aqara" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara"
+          }
+        }
+      }
+    },
+    "Aqara account" : {
+      "comment" : "Aqara: label of the account field",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara-Konto"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Λογαριασμός Aqara"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuenta de Aqara"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compte Aqara"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Account Aqara"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqaraアカウント"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Аккаунт Aqara"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara hesabı"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara 帳號"
+          }
+        }
+      }
+    },
+    "Aqara ended the sign-in. Ask for a new code and sign in again to keep controlling its devices." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara hat die Anmeldung beendet. Fordere einen neuen Code an und melde dich erneut an, um die Geräte weiter zu steuern."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Η Aqara τερμάτισε τη σύνδεση. Ζητήστε νέο κωδικό και συνδεθείτε ξανά για να συνεχίσετε να ελέγχετε τις συσκευές της."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara cerró la sesión. Pide un código nuevo e inicia sesión otra vez para seguir controlando sus dispositivos."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara a mis fin à la connexion. Demandez un nouveau code et reconnectez-vous pour continuer à piloter ses appareils."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara ha chiuso l’accesso. Chiedi un nuovo codice e accedi di nuovo per continuare a controllare i suoi dispositivi."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqaraのサインインが終了しました。デバイスの操作を続けるには、新しいコードを受け取って再度サインインしてください。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara завершила вход. Запросите новый код и войдите снова, чтобы и дальше управлять её устройствами."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara oturumu sonlandırdı. Cihazlarını kontrol etmeye devam etmek için yeni bir kod isteyip tekrar giriş yapın."
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara 已結束登入。請索取新的驗證碼並重新登入，才能繼續控制它的裝置。"
+          }
+        }
+      }
+    },
     "BETA" : {
       "comment" : "Small badge next to a feature still in beta; short, in capitals",
       "localizations" : {
@@ -4296,6 +4529,7 @@
       }
     },
     "Changes saved on either one reach the other while both are on the same Wi-Fi: the floor plan, device links, Home Assistant, Hue and Homebridge." : {
+      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4349,6 +4583,123 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "兩台裝置連接同一個 Wi-Fi 時，在任一台儲存的變更都會傳到另一台：平面圖、裝置連結、Home Assistant、Hue 和 Homebridge。"
+          }
+        }
+      }
+    },
+    "Changes saved on either one reach the other while both are on the same Wi-Fi: the floor plan, device links, Home Assistant, Hue, Homebridge and Aqara." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Was du auf einem Gerät sicherst, erreicht das andere, solange beide im selben WLAN sind: Grundriss, Geräteverknüpfungen, Home Assistant, Hue, Homebridge und Aqara."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Οι αλλαγές που αποθηκεύονται στη μία συσκευή φτάνουν στην άλλη όσο είναι και οι δύο στο ίδιο Wi-Fi: η κάτοψη, οι συνδέσεις συσκευών, το Home Assistant, το Hue, το Homebridge και το Aqara."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Los cambios guardados en uno llegan al otro mientras ambos estén en la misma red Wi-Fi: el plano, los vínculos de dispositivos, Home Assistant, Hue, Homebridge y Aqara."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce qui est enregistré sur l’un parvient à l’autre tant que les deux sont sur le même Wi-Fi : le plan, les liaisons des appareils, Home Assistant, Hue, Homebridge et Aqara."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ciò che salvi su uno arriva all’altro finché sono sulla stessa rete Wi-Fi: piantina, collegamenti dei dispositivi, Home Assistant, Hue, Homebridge e Aqara."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "両方が同じWi-Fiに接続している間は、どちらかで保存した変更がもう一方にも反映されます：間取り、デバイスのリンク、Home Assistant、Hue、Homebridge、Aqara。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пока оба устройства в одной сети Wi-Fi, изменения, сохранённые на одном, попадают на другое: план, привязки устройств, Home Assistant, Hue, Homebridge и Aqara."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Birinde kaydedilen değişiklikler, ikisi aynı Wi-Fi ağındayken diğerine ulaşır: kat planı, cihaz bağlantıları, Home Assistant, Hue, Homebridge ve Aqara."
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "兩台裝置連接同一個 Wi-Fi 時，在任一台儲存的變更都會傳到另一台：平面圖、裝置連結、Home Assistant、Hue、Homebridge 和 Aqara。"
+          }
+        }
+      }
+    },
+    "China mainland" : {
+      "comment" : "Aqara region",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Festlandchina"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ηπειρωτική Κίνα"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "China continental"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chine continentale"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cina continentale"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "中国本土"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Материковый Китай"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Çin anakarası"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "中國大陸"
           }
         }
       }
@@ -4529,6 +4880,122 @@
         }
       }
     },
+    "Choose the region your Aqara app uses. The keys and the sign-in stay on this iPad, in the Keychain, and go to the computer you paired, over your encrypted link. Changes made in the Aqara app show up within 12 seconds." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle die Region, die deine Aqara-App verwendet. Die Schlüssel und die Anmeldung bleiben auf diesem iPad im Schlüsselbund und gehen über eure verschlüsselte Verbindung an den gekoppelten Computer. Änderungen in der Aqara-App sind innerhalb von 12 Sekunden zu sehen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επιλέξτε την περιοχή που χρησιμοποιεί η εφαρμογή Aqara. Τα κλειδιά και η σύνδεση μένουν σε αυτό το iPad, στο Μπρελόκ, και πηγαίνουν στον υπολογιστή με τον οποίο κάνατε σύζευξη, μέσω της κρυπτογραφημένης σύνδεσής σας. Οι αλλαγές από την εφαρμογή Aqara φαίνονται μέσα σε 12 δευτερόλεπτα."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elige la región que usa tu app de Aqara. Las claves y la sesión se quedan en este iPad, en el llavero, y van al ordenador que hayas enlazado a través de vuestro enlace cifrado. Los cambios hechos en la app de Aqara se ven en menos de 12 segundos."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez la région qu’utilise votre app Aqara. Les clés et la connexion restent sur cet iPad, dans le trousseau, et vont à l’ordinateur jumelé via votre liaison chiffrée. Les changements faits dans l’app Aqara s’affichent en moins de 12 secondes."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli la regione usata dalla tua app Aqara. Le chiavi e l’accesso restano su questo iPad, nel Portachiavi, e arrivano al computer abbinato tramite il collegamento crittografato. Le modifiche fatte nell’app Aqara si vedono entro 12 secondi."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqaraアプリで使っている地域を選んでください。キーとサインイン情報はこのiPadのキーチェーンに保存され、暗号化されたリンクでペアリングしたコンピュータにも送られます。Aqaraアプリでの変更は12秒以内に反映されます。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выберите регион, который использует ваше приложение Aqara. Ключи и вход хранятся на этом iPad в связке ключей и передаются на связанный компьютер по вашему зашифрованному каналу. Изменения в приложении Aqara видны в течение 12 секунд."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara uygulamanızın kullandığı bölgeyi seçin. Anahtarlar ve oturum bu iPad’de, Anahtar Zinciri’nde kalır ve şifreli bağlantınız üzerinden eşlediğiniz bilgisayara gider. Aqara uygulamasında yapılan değişiklikler 12 saniye içinde görünür."
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "請選擇你的 Aqara App 所使用的地區。金鑰與登入資料會保留在這台 iPad 的鑰匙圈中，並透過你的加密連線傳到你配對的電腦。在 Aqara App 中所做的變更會在 12 秒內顯示。"
+          }
+        }
+      }
+    },
+    "Choose the region your Aqara app uses. The keys and the sign-in stay on this iPhone, in the Keychain, and go to the computer you paired, over your encrypted link. Changes made in the Aqara app show up within 12 seconds." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle die Region, die deine Aqara-App verwendet. Die Schlüssel und die Anmeldung bleiben auf diesem iPhone im Schlüsselbund und gehen über eure verschlüsselte Verbindung an den gekoppelten Computer. Änderungen in der Aqara-App sind innerhalb von 12 Sekunden zu sehen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επιλέξτε την περιοχή που χρησιμοποιεί η εφαρμογή Aqara. Τα κλειδιά και η σύνδεση μένουν σε αυτό το iPhone, στο Μπρελόκ, και πηγαίνουν στον υπολογιστή με τον οποίο κάνατε σύζευξη, μέσω της κρυπτογραφημένης σύνδεσής σας. Οι αλλαγές από την εφαρμογή Aqara φαίνονται μέσα σε 12 δευτερόλεπτα."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elige la región que usa tu app de Aqara. Las claves y la sesión se quedan en este iPhone, en el llavero, y van al ordenador que hayas enlazado a través de vuestro enlace cifrado. Los cambios hechos en la app de Aqara se ven en menos de 12 segundos."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez la région qu’utilise votre app Aqara. Les clés et la connexion restent sur cet iPhone, dans le trousseau, et vont à l’ordinateur jumelé via votre liaison chiffrée. Les changements faits dans l’app Aqara s’affichent en moins de 12 secondes."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli la regione usata dalla tua app Aqara. Le chiavi e l’accesso restano su questo iPhone, nel Portachiavi, e arrivano al computer abbinato tramite il collegamento crittografato. Le modifiche fatte nell’app Aqara si vedono entro 12 secondi."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqaraアプリで使っている地域を選んでください。キーとサインイン情報はこのiPhoneのキーチェーンに保存され、暗号化されたリンクでペアリングしたコンピュータにも送られます。Aqaraアプリでの変更は12秒以内に反映されます。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выберите регион, который использует ваше приложение Aqara. Ключи и вход хранятся на этом iPhone в связке ключей и передаются на связанный компьютер по вашему зашифрованному каналу. Изменения в приложении Aqara видны в течение 12 секунд."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara uygulamanızın kullandığı bölgeyi seçin. Anahtarlar ve oturum bu iPhone’da, Anahtar Zinciri’nde kalır ve şifreli bağlantınız üzerinden eşlediğiniz bilgisayara gider. Aqara uygulamasında yapılan değişiklikler 12 saniye içinde görünür."
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "請選擇你的 Aqara App 所使用的地區。金鑰與登入資料會保留在這支 iPhone 的鑰匙圈中，並透過你的加密連線傳到你配對的電腦。在 Aqara App 中所做的變更會在 12 秒內顯示。"
+          }
+        }
+      }
+    },
     "Close" : {
       "comment" : "Button (and VoiceOver label of the × button) that closes the scan",
       "localizations" : {
@@ -4643,6 +5110,65 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "關閉 House Control"
+          }
+        }
+      }
+    },
+    "Code" : {
+      "comment" : "Aqara: label of the field for the code Aqara sent",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κωδικός"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Código"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Codice"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コード"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Код"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kod"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "驗證碼"
           }
         }
       }
@@ -4766,6 +5292,7 @@
       }
     },
     "Connect Home Assistant, Philips Hue, Homebridge or Apple Home in Settings first; their devices then appear here to choose from." : {
+      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4819,6 +5346,64 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "請先在「設定」中連接 Home Assistant、Philips Hue、Homebridge 或 Apple Home；它們的裝置隨後會出現在這裡供你選擇。"
+          }
+        }
+      }
+    },
+    "Connect Home Assistant, Philips Hue, Homebridge, Aqara or Apple Home in Settings first; their devices then appear here to choose from." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbinde zuerst Home Assistant, Philips Hue, Homebridge, Aqara oder Apple Home in den Einstellungen; ihre Geräte erscheinen dann hier zur Auswahl."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Συνδέστε πρώτα Home Assistant, Philips Hue, Homebridge, Aqara ή Apple Home στις Ρυθμίσεις· οι συσκευές τους θα εμφανιστούν εδώ για επιλογή."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Primero conecta Home Assistant, Philips Hue, Homebridge, Aqara o Apple Home en Ajustes; sus dispositivos aparecerán aquí para elegir."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connectez d’abord Home Assistant, Philips Hue, Homebridge, Aqara ou Apple Home dans Réglages ; leurs appareils apparaîtront ici pour que vous puissiez choisir."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prima connetti Home Assistant, Philips Hue, Homebridge, Aqara o Apple Home in Impostazioni; i loro dispositivi appariranno qui da scegliere."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "先に「設定」でHome Assistant、Philips Hue、Homebridge、Aqara、Apple Homeのいずれかに接続してください。そのデバイスがここに表示され、選択できるようになります。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сначала подключите Home Assistant, Philips Hue, Homebridge, Aqara или Apple Home в Настройках — тогда их устройства появятся здесь для выбора."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Önce Ayarlar’da Home Assistant, Philips Hue, Homebridge, Aqara veya Apple Home’u bağlayın; cihazları seçmeniz için burada görünür."
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "請先在「設定」中連接 Home Assistant、Philips Hue、Homebridge、Aqara 或 Apple Home；它們的裝置隨後會出現在這裡供你選擇。"
           }
         }
       }
@@ -4882,6 +5467,7 @@
       }
     },
     "Connect Smart Life, Home Assistant, Philips Hue, Homebridge or Apple Home in Settings first; their devices then appear here to choose from." : {
+      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -4993,6 +5579,64 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在「設定」中連接 Smart Life、Home Assistant、Philips Hue、Homebridge 或 Apple Home，它們的裝置就會出現在這裡供你挑選。"
+          }
+        }
+      }
+    },
+    "Connect Smart Life, Home Assistant, Philips Hue, Homebridge, Aqara or Apple Home in Settings first; their devices then appear here to choose from." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbinde zuerst Smart Life, Home Assistant, Philips Hue, Homebridge, Aqara oder Apple Home in den Einstellungen; ihre Geräte erscheinen dann hier zur Auswahl."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Συνδέστε πρώτα Smart Life, Home Assistant, Philips Hue, Homebridge, Aqara ή Apple Home στις Ρυθμίσεις· οι συσκευές τους θα εμφανιστούν εδώ για επιλογή."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Primero conecta Smart Life, Home Assistant, Philips Hue, Homebridge, Aqara o Apple Home en Ajustes; sus dispositivos aparecerán aquí para elegir."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connectez d’abord Smart Life, Home Assistant, Philips Hue, Homebridge, Aqara ou Apple Home dans Réglages ; leurs appareils apparaîtront ici pour que vous puissiez choisir."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prima connetti Smart Life, Home Assistant, Philips Hue, Homebridge, Aqara o Apple Home in Impostazioni; i loro dispositivi appariranno qui da scegliere."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "先に「設定」でSmart Life、Home Assistant、Philips Hue、Homebridge、Aqara、Apple Homeのいずれかに接続してください。そのデバイスがここに表示され、選択できるようになります。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сначала подключите Smart Life, Home Assistant, Philips Hue, Homebridge, Aqara или Apple Home в Настройках — тогда их устройства появятся здесь для выбора."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Önce Ayarlar’da Smart Life, Home Assistant, Philips Hue, Homebridge, Aqara veya Apple Home’u bağlayın; cihazları seçmeniz için burada görünür."
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "請先在「設定」中連接 Smart Life、Home Assistant、Philips Hue、Homebridge、Aqara 或 Apple Home；它們的裝置隨後會出現在這裡供你選擇。"
           }
         }
       }
@@ -6706,6 +7350,64 @@
         }
       }
     },
+    "Disconnect Aqara?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara trennen?"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αποσύνδεση της Aqara;"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Desconectar Aqara?"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Déconnecter Aqara ?"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disconnettere Aqara?"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqaraとの接続を解除しますか？"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отключить Aqara?"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara bağlantısı kesilsin mi?"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "要中斷與 Aqara 的連線嗎？"
+          }
+        }
+      }
+    },
     "Disconnect Home Assistant?" : {
       "localizations" : {
         "de" : {
@@ -7232,6 +7934,65 @@
         }
       }
     },
+    "Email or phone number" : {
+      "comment" : "Aqara: placeholder of the account field",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "E-Mail oder Telefonnummer"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Email ή αριθμός τηλεφώνου"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Correo o número de teléfono"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "E-mail ou numéro de téléphone"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "E-mail o numero di telefono"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メールアドレスまたは電話番号"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Email или номер телефона"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "E-posta veya telefon numarası"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "電子郵件或電話號碼"
+          }
+        }
+      }
+    },
     "Estimated" : {
       "comment" : "Devices: the room temperature has no thermometer and is estimated",
       "localizations" : {
@@ -7287,6 +8048,65 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "估算"
+          }
+        }
+      }
+    },
+    "Europe" : {
+      "comment" : "Aqara region",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Europa"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ευρώπη"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Europa"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Europe"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Europa"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ヨーロッパ"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Европа"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avrupa"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "歐洲"
           }
         }
       }
@@ -7881,6 +8701,7 @@
       "shouldTranslate" : false
     },
     "Home Assistant, Hue and Homebridge set up here or on your paired computer work on both, shared over your encrypted link." : {
+      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -7934,6 +8755,64 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在這裡或你配對的電腦上設定的 Home Assistant、Hue 和 Homebridge，兩邊都能使用，透過你的加密連線共用。"
+          }
+        }
+      }
+    },
+    "Home Assistant, Hue, Homebridge and Aqara set up here or on your paired computer work on both, shared over your encrypted link." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Home Assistant, Hue, Homebridge und Aqara, hier oder auf deinem gekoppelten Computer eingerichtet, funktionieren auf beiden – geteilt über eure verschlüsselte Verbindung."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το Home Assistant, το Hue, το Homebridge και το Aqara που ρυθμίζονται εδώ ή στον συζευγμένο υπολογιστή σας λειτουργούν και στα δύο, μέσω της κρυπτογραφημένης σύνδεσής σας."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Home Assistant, Hue, Homebridge y Aqara, configurados aquí o en tu ordenador enlazado, funcionan en los dos y se comparten a través de vuestro enlace cifrado."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Home Assistant, Hue, Homebridge et Aqara, configurés ici ou sur votre ordinateur jumelé, fonctionnent sur les deux, partagés via votre liaison chiffrée."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Home Assistant, Hue, Homebridge e Aqara, configurati qui o sul computer abbinato, funzionano su entrambi, condivisi tramite il collegamento crittografato."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ここかペアリングしたコンピュータで設定したHome Assistant、Hue、Homebridge、Aqaraは、暗号化されたリンクで共有され、両方で使えます。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Home Assistant, Hue, Homebridge и Aqara, настроенные здесь или на связанном компьютере, работают на обоих — через ваш зашифрованный канал."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Burada veya eşlenmiş bilgisayarınızda kurulan Home Assistant, Hue, Homebridge ve Aqara, şifreli bağlantınız üzerinden paylaşılarak ikisinde de çalışır."
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在這裡或你配對的電腦上設定的 Home Assistant、Hue、Homebridge 和 Aqara，兩邊都能使用，透過你的加密連線共用。"
           }
         }
       }
@@ -8294,6 +9173,7 @@
       }
     },
     "House Control talks to your own devices: Tuya's servers for Smart Life, your Home Assistant, your Hue Bridge, your Homebridge, Apple Home, and your paired computer. Nothing else leaves this iPad." : {
+      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -8352,6 +9232,7 @@
       }
     },
     "House Control talks to your own devices: Tuya's servers for Smart Life, your Home Assistant, your Hue Bridge, your Homebridge, Apple Home, and your paired computer. Nothing else leaves this iPhone." : {
+      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -8409,7 +9290,124 @@
         }
       }
     },
+    "House Control talks to your own devices: Tuya's servers for Smart Life, your Home Assistant, your Hue Bridge, your Homebridge, Aqara's servers, Apple Home, and your paired computer. Nothing else leaves this iPad." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control spricht nur mit deinen eigenen Geräten: den Tuya-Servern für Smart Life, deinem Home Assistant, deiner Hue Bridge, deinem Homebridge, den Servern von Aqara, Apple Home und deinem gekoppelten Computer. Sonst verlässt nichts dieses iPad."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το House Control επικοινωνεί με τις δικές σας συσκευές: τους διακομιστές της Tuya για το Smart Life, το Home Assistant σας, το Hue Bridge σας, το Homebridge σας, τους διακομιστές της Aqara, το Apple Home και τον συζευγμένο υπολογιστή σας. Τίποτε άλλο δεν φεύγει από αυτό το iPad."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control habla con tus propios dispositivos: los servidores de Tuya para Smart Life, tu Home Assistant, tu Hue Bridge, tu Homebridge, los servidores de Aqara, Apple Home y tu ordenador enlazado. Nada más sale de este iPad."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control ne communique qu’avec vos propres appareils : les serveurs de Tuya pour Smart Life, votre Home Assistant, votre pont Hue, votre Homebridge, les serveurs d’Aqara, Apple Home et votre ordinateur jumelé. Rien d’autre ne quitte cet iPad."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control comunica solo con i tuoi dispositivi: i server di Tuya per Smart Life, il tuo Home Assistant, il tuo Hue Bridge, il tuo Homebridge, i server di Aqara, Apple Home e il computer abbinato. Nient’altro lascia questo iPad."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Controlが通信するのはあなたのデバイスだけです：Smart Life用のTuyaのサーバー、Home Assistant、Hue Bridge、Homebridge、Aqaraのサーバー、Apple Home、ペアリングしたコンピュータ。それ以外の情報がこのiPadから送信されることはありません。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control общается только с вашими устройствами: серверами Tuya для Smart Life, вашим Home Assistant, вашим Hue Bridge, вашим Homebridge, серверами Aqara, Apple Home и связанным компьютером. Больше ничего не покидает этот iPad."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control kendi cihazlarınızla konuşur: Smart Life için Tuya sunucuları, Home Assistant’ınız, Hue Bridge’iniz, Homebridge’iniz, Aqara’nın sunucuları, Apple Home ve eşlenmiş bilgisayarınız. Bu iPad’den başka hiçbir şey çıkmaz."
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control 只會與你自己的裝置通訊：Smart Life 的 Tuya 伺服器、你的 Home Assistant、你的 Hue Bridge、你的 Homebridge、Aqara 的伺服器、Apple Home，以及你配對的電腦。其他任何資料都不會離開這台 iPad。"
+          }
+        }
+      }
+    },
+    "House Control talks to your own devices: Tuya's servers for Smart Life, your Home Assistant, your Hue Bridge, your Homebridge, Aqara's servers, Apple Home, and your paired computer. Nothing else leaves this iPhone." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control spricht nur mit deinen eigenen Geräten: den Tuya-Servern für Smart Life, deinem Home Assistant, deiner Hue Bridge, deinem Homebridge, den Servern von Aqara, Apple Home und deinem gekoppelten Computer. Sonst verlässt nichts dieses iPhone."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το House Control επικοινωνεί με τις δικές σας συσκευές: τους διακομιστές της Tuya για το Smart Life, το Home Assistant σας, το Hue Bridge σας, το Homebridge σας, τους διακομιστές της Aqara, το Apple Home και τον συζευγμένο υπολογιστή σας. Τίποτε άλλο δεν φεύγει από αυτό το iPhone."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control habla con tus propios dispositivos: los servidores de Tuya para Smart Life, tu Home Assistant, tu Hue Bridge, tu Homebridge, los servidores de Aqara, Apple Home y tu ordenador enlazado. Nada más sale de este iPhone."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control ne communique qu’avec vos propres appareils : les serveurs de Tuya pour Smart Life, votre Home Assistant, votre pont Hue, votre Homebridge, les serveurs d’Aqara, Apple Home et votre ordinateur jumelé. Rien d’autre ne quitte cet iPhone."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control comunica solo con i tuoi dispositivi: i server di Tuya per Smart Life, il tuo Home Assistant, il tuo Hue Bridge, il tuo Homebridge, i server di Aqara, Apple Home e il computer abbinato. Nient’altro lascia questo iPhone."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Controlが通信するのはあなたのデバイスだけです：Smart Life用のTuyaのサーバー、Home Assistant、Hue Bridge、Homebridge、Aqaraのサーバー、Apple Home、ペアリングしたコンピュータ。それ以外の情報がこのiPhoneから送信されることはありません。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control общается только с вашими устройствами: серверами Tuya для Smart Life, вашим Home Assistant, вашим Hue Bridge, вашим Homebridge, серверами Aqara, Apple Home и связанным компьютером. Больше ничего не покидает этот iPhone."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control kendi cihazlarınızla konuşur: Smart Life için Tuya sunucuları, Home Assistant’ınız, Hue Bridge’iniz, Homebridge’iniz, Aqara’nın sunucuları, Apple Home ve eşlenmiş bilgisayarınız. Bu iPhone’dan başka hiçbir şey çıkmaz."
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control 只會與你自己的裝置通訊：Smart Life 的 Tuya 伺服器、你的 Home Assistant、你的 Hue Bridge、你的 Homebridge、Aqara 的伺服器、Apple Home，以及你配對的電腦。其他任何資料都不會離開這支 iPhone。"
+          }
+        }
+      }
+    },
     "House Control talks to your own devices: your Home Assistant, your Hue Bridge, your Homebridge, Apple Home, and your paired computer. Nothing else leaves this iPad." : {
+      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -8468,6 +9466,7 @@
       }
     },
     "House Control talks to your own devices: your Home Assistant, your Hue Bridge, your Homebridge, Apple Home, and your paired computer. Nothing else leaves this iPhone." : {
+      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -8521,6 +9520,122 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "House Control 只會與你自己的裝置通訊：你的 Home Assistant、你的 Hue Bridge、你的 Homebridge、Apple Home，以及你配對的電腦。其他任何資料都不會離開這支 iPhone。"
+          }
+        }
+      }
+    },
+    "House Control talks to your own devices: your Home Assistant, your Hue Bridge, your Homebridge, Aqara's servers, Apple Home, and your paired computer. Nothing else leaves this iPad." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control spricht nur mit deinen eigenen Geräten: deinem Home Assistant, deiner Hue Bridge, deinem Homebridge, den Servern von Aqara, Apple Home und deinem gekoppelten Computer. Sonst verlässt nichts dieses iPad."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το House Control επικοινωνεί με τις δικές σας συσκευές: το Home Assistant σας, το Hue Bridge σας, το Homebridge σας, τους διακομιστές της Aqara, το Apple Home και τον συζευγμένο υπολογιστή σας. Τίποτε άλλο δεν φεύγει από αυτό το iPad."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control habla con tus propios dispositivos: tu Home Assistant, tu Hue Bridge, tu Homebridge, los servidores de Aqara, Apple Home y tu ordenador enlazado. Nada más sale de este iPad."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control ne communique qu’avec vos propres appareils : votre Home Assistant, votre pont Hue, votre Homebridge, les serveurs d’Aqara, Apple Home et votre ordinateur jumelé. Rien d’autre ne quitte cet iPad."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control comunica solo con i tuoi dispositivi: il tuo Home Assistant, il tuo Hue Bridge, il tuo Homebridge, i server di Aqara, Apple Home e il computer abbinato. Nient’altro lascia questo iPad."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Controlが通信するのはあなたのデバイスだけです：Home Assistant、Hue Bridge、Homebridge、Aqaraのサーバー、Apple Home、ペアリングしたコンピュータ。それ以外の情報がこのiPadから送信されることはありません。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control общается только с вашими устройствами: вашим Home Assistant, вашим Hue Bridge, вашим Homebridge, серверами Aqara, Apple Home и связанным компьютером. Больше ничего не покидает этот iPad."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control kendi cihazlarınızla konuşur: Home Assistant’ınız, Hue Bridge’iniz, Homebridge’iniz, Aqara’nın sunucuları, Apple Home ve eşlenmiş bilgisayarınız. Bu iPad’den başka hiçbir şey çıkmaz."
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control 只會與你自己的裝置通訊：你的 Home Assistant、你的 Hue Bridge、你的 Homebridge、Aqara 的伺服器、Apple Home，以及你配對的電腦。其他任何資料都不會離開這台 iPad。"
+          }
+        }
+      }
+    },
+    "House Control talks to your own devices: your Home Assistant, your Hue Bridge, your Homebridge, Aqara's servers, Apple Home, and your paired computer. Nothing else leaves this iPhone." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control spricht nur mit deinen eigenen Geräten: deinem Home Assistant, deiner Hue Bridge, deinem Homebridge, den Servern von Aqara, Apple Home und deinem gekoppelten Computer. Sonst verlässt nichts dieses iPhone."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το House Control επικοινωνεί με τις δικές σας συσκευές: το Home Assistant σας, το Hue Bridge σας, το Homebridge σας, τους διακομιστές της Aqara, το Apple Home και τον συζευγμένο υπολογιστή σας. Τίποτε άλλο δεν φεύγει από αυτό το iPhone."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control habla con tus propios dispositivos: tu Home Assistant, tu Hue Bridge, tu Homebridge, los servidores de Aqara, Apple Home y tu ordenador enlazado. Nada más sale de este iPhone."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control ne communique qu’avec vos propres appareils : votre Home Assistant, votre pont Hue, votre Homebridge, les serveurs d’Aqara, Apple Home et votre ordinateur jumelé. Rien d’autre ne quitte cet iPhone."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control comunica solo con i tuoi dispositivi: il tuo Home Assistant, il tuo Hue Bridge, il tuo Homebridge, i server di Aqara, Apple Home e il computer abbinato. Nient’altro lascia questo iPhone."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Controlが通信するのはあなたのデバイスだけです：Home Assistant、Hue Bridge、Homebridge、Aqaraのサーバー、Apple Home、ペアリングしたコンピュータ。それ以外の情報がこのiPhoneから送信されることはありません。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control общается только с вашими устройствами: вашим Home Assistant, вашим Hue Bridge, вашим Homebridge, серверами Aqara, Apple Home и связанным компьютером. Больше ничего не покидает этот iPhone."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control kendi cihazlarınızla konuşur: Home Assistant’ınız, Hue Bridge’iniz, Homebridge’iniz, Aqara’nın sunucuları, Apple Home ve eşlenmiş bilgisayarınız. Bu iPhone’dan başka hiçbir şey çıkmaz."
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "House Control 只會與你自己的裝置通訊：你的 Home Assistant、你的 Hue Bridge、你的 Homebridge、Aqara 的伺服器、Apple Home，以及你配對的電腦。其他任何資料都不會離開這支 iPhone。"
           }
         }
       }
@@ -9697,6 +10812,65 @@
         }
       }
     },
+    "Korea" : {
+      "comment" : "Aqara region",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Korea"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κορέα"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Corea"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Corée"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Corea"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "韓国"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Корея"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kore"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "韓國"
+          }
+        }
+      }
+    },
     "Lamp" : {
       "comment" : "Name of a lamp pinned during a scan, until it is linked\nScan: kind of a pinned device",
       "localizations" : {
@@ -9870,6 +11044,65 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "來自「家庭」App 的燈、冷氣和感應器"
+          }
+        }
+      }
+    },
+    "Lamps, switches and AC controllers" : {
+      "comment" : "Settings: under Aqara while not connected",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lampen, Schalter und Klimasteuerungen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Λάμπες, διακόπτες και ελεγκτές κλιματιστικών"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lámparas, interruptores y controladores de aire"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lampes, interrupteurs et contrôleurs de clim"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lampade, interruttori e controller per condizionatori"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "照明・スイッチ・エアコンコントローラー"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лампы, выключатели и контроллеры кондиционеров"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lambalar, anahtarlar ve klima kumandaları"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "燈具、開關與冷氣控制器"
           }
         }
       }
@@ -15550,6 +16783,65 @@
         }
       }
     },
+    "Region" : {
+      "comment" : "Aqara: label of the picker for the data centre of the Aqara account",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Region"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Περιοχή"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Región"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Région"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Regione"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "地域"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Регион"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bölge"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "地區"
+          }
+        }
+      }
+    },
     "Remove" : {
       "comment" : "Scan: menu of a pinned device; removes the pin",
       "localizations" : {
@@ -16603,6 +17895,65 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "房間、燈、冷氣、家具"
+          }
+        }
+      }
+    },
+    "Russia" : {
+      "comment" : "Aqara region",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Russland"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ρωσία"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rusia"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Russie"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Russia"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ロシア"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Россия"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rusya"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "俄羅斯"
           }
         }
       }
@@ -17779,6 +19130,124 @@
         }
       }
     },
+    "Send a new code" : {
+      "comment" : "Aqara: button",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neuen Code senden"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αποστολή νέου κωδικού"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enviar un código nuevo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Envoyer un nouveau code"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invia un nuovo codice"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しいコードを送信"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отправить новый код"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni kod gönder"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "傳送新的驗證碼"
+          }
+        }
+      }
+    },
+    "Send code" : {
+      "comment" : "Aqara: button that asks Aqara for a sign-in code",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code senden"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αποστολή κωδικού"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enviar código"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Envoyer le code"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invia codice"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コードを送信"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отправить код"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kod gönder"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "傳送驗證碼"
+          }
+        }
+      }
+    },
     "Sent to %@" : {
       "comment" : "Banner: this device's floor plan went to the paired computer; the placeholder is its name",
       "localizations" : {
@@ -18305,6 +19774,65 @@
         }
       }
     },
+    "Sign in" : {
+      "comment" : "Aqara: button that signs in with the code",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anmelden"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Σύνδεση"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Iniciar sesión"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se connecter"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accedi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サインイン"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Войти"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giriş yap"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "登入"
+          }
+        }
+      }
+    },
     "Sign in again" : {
       "comment" : "Settings: under Homebridge when its session ran out",
       "localizations" : {
@@ -18360,6 +19888,64 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重新登入"
+          }
+        }
+      }
+    },
+    "Sign in at **developer.aqara.com** with your Aqara account, create a project (free), then copy its App ID, Key ID and App Key here." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Melde dich auf **developer.aqara.com** mit deinem Aqara-Konto an, lege ein Projekt an (kostenlos) und kopiere dann App ID, Key ID und App Key hierher."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Συνδεθείτε στο **developer.aqara.com** με τον λογαριασμό Aqara, δημιουργήστε ένα έργο (δωρεάν) και αντιγράψτε εδώ τα App ID, Key ID και App Key του."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inicia sesión en **developer.aqara.com** con tu cuenta de Aqara, crea un proyecto (gratis) y copia aquí su App ID, Key ID y App Key."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connectez-vous sur **developer.aqara.com** avec votre compte Aqara, créez un projet (gratuit), puis copiez ici son App ID, sa Key ID et son App Key."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accedi a **developer.aqara.com** con il tuo account Aqara, crea un progetto (gratis) e copia qui App ID, Key ID e App Key."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**developer.aqara.com**にAqaraアカウントでサインインしてプロジェクトを作成し(無料)、そのApp ID、Key ID、App Keyをここにコピーしてください。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Войдите на **developer.aqara.com** со своим аккаунтом Aqara, создайте проект (бесплатно) и скопируйте сюда его App ID, Key ID и App Key."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**developer.aqara.com**’a Aqara hesabınızla giriş yapın, bir proje oluşturun (ücretsiz) ve App ID, Key ID ile App Key bilgilerini buraya kopyalayın."
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用你的 Aqara 帳號登入 **developer.aqara.com**，建立一個專案（免費），再將它的 App ID、Key ID 與 App Key 複製到這裡。"
           }
         }
       }
@@ -18827,6 +20413,65 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "模擬中，稍後連結"
+          }
+        }
+      }
+    },
+    "Singapore (Asia, India, Oceania)" : {
+      "comment" : "Aqara region",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Singapur (Asien, Indien, Ozeanien)"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Σιγκαπούρη (Ασία, Ινδία, Ωκεανία)"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Singapur (Asia, India, Oceanía)"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Singapour (Asie, Inde, Océanie)"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Singapore (Asia, India, Oceania)"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "シンガポール(アジア、インド、オセアニア)"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сингапур (Азия, Индия, Океания)"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Singapur (Asya, Hindistan, Okyanusya)"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新加坡（亞洲、印度、大洋洲）"
           }
         }
       }
@@ -22702,6 +24347,65 @@
         }
       }
     },
+    "United States (the Americas)" : {
+      "comment" : "Aqara region",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vereinigte Staaten (Amerika)"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ηνωμένες Πολιτείες (Αμερική)"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estados Unidos (América)"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "États-Unis (Amériques)"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stati Uniti (Americhe)"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アメリカ合衆国(南北アメリカ)"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "США (Америка)"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Amerika Birleşik Devletleri (Amerika kıtası)"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "美國（美洲）"
+          }
+        }
+      }
+    },
     "Unpair" : {
       "comment" : "Button that ends the link to the paired computer",
       "localizations" : {
@@ -23986,6 +25690,64 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "整個家"
+          }
+        }
+      }
+    },
+    "Your Aqara developer project" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dein Aqara-Entwicklerprojekt"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το έργο σας στο Aqara για προγραμματιστές"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tu proyecto de desarrollador de Aqara"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Votre projet développeur Aqara"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il tuo progetto sviluppatore Aqara"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara開発者プロジェクト"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ваш проект разработчика Aqara"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aqara geliştirici projeniz"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你的 Aqara 開發者專案"
           }
         }
       }

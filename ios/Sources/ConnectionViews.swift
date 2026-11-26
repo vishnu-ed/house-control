@@ -714,6 +714,7 @@ enum ConnectionLook {
     static let homeAssistant = Color(red: 0.09, green: 0.74, blue: 0.95)
     static let hue = Color(red: 0.76, green: 0.55, blue: 1)
     static let homebridge = Color(red: 0.56, green: 0.42, blue: 1)
+    static let aqara = Color(red: 0.18, green: 0.71, blue: 0.66)
     static let homeKit = Color(red: 1, green: 0.7, blue: 0.25)
 
     static func tint(_ service: String) -> Color {
@@ -722,6 +723,7 @@ enum ConnectionLook {
         case "homeassistant": homeAssistant
         case "hue": hue
         case "homebridge": homebridge
+        case "aqara": aqara
         default: homeKit
         }
     }
@@ -732,6 +734,7 @@ enum ConnectionLook {
         case "homeassistant": "server.rack"
         case "hue": "lightbulb.led.fill"
         case "homebridge": "point.3.connected.trianglepath.dotted"
+        case "aqara": "sensor.fill"
         default: "homekit"
         }
     }
@@ -742,6 +745,7 @@ enum ConnectionLook {
         case "homeassistant": "Home Assistant"
         case "hue": "Philips Hue"
         case "homebridge": "Homebridge"
+        case "aqara": "Aqara"
         default: "Apple Home"
         }
     }

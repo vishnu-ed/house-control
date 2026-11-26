@@ -3,6 +3,18 @@
 What changed in each release of House Control. The Mac app is on
 [Releases](https://github.com/0xProbabillity/house-control/releases); the iPhone app is on the App Store and TestFlight.
 
+## Unreleased
+
+### Aqara
+
+- **Aqara.** A sixth way to connect real devices: **Connections → Aqara** (on the iPhone **Settings → Aqara**) signs
+  in to Aqara's cloud with the keys of a free project on developer.aqara.com and a code Aqara sends to your account.
+  Aqara bulbs, light drivers and strips (with brightness, white temperature and colour where they have them), every
+  channel of a wall switch or relay, smart plugs, thermometers, the AC Partner P3, Aqara's AC controllers and
+  thermostats, and air conditioners learned by an M2 or M3 hub's infrared remote can then be linked — on the Mac as
+  well as the iPhone. Changes made in the Aqara app show up within 12 seconds. The sign-in renews itself and
+  travels between a Mac and its iPhones like Home Assistant's. See [docs/connections.md](docs/connections.md#aqara).
+
 ## 1.7.0 — 2026-11-24 (TestFlight, team only)
 
 ### Homebridge, and plugs that look like outlets

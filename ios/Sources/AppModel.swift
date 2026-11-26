@@ -28,6 +28,7 @@ enum SettingsRoute: Hashable, Identifiable {
     case homeAssistant
     case hue
     case homebridge
+    case aqara
     case devices
     case language
 
@@ -40,6 +41,7 @@ enum SettingsRoute: Hashable, Identifiable {
         case "homeassistant": self = .homeAssistant
         case "hue": self = .hue
         case "homebridge": self = .homebridge
+        case "aqara": self = .aqara
         default: return nil
         }
     }
@@ -96,6 +98,9 @@ final class AppModel {
     private(set) var homebridgeName: String?
     /// Homebridge's session ran out and needs the owner to sign in again (two-factor accounts).
     private(set) var homebridgeExpired = false
+    /// The Aqara account signed in (shared by the Mac), and whether its sign-in ran out.
+    private(set) var aqaraAccount: String?
+    private(set) var aqaraExpired = false
     private(set) var homeKit: HomeKitStatus = .off
     @ObservationIgnored let homeKitService = HomeKitService()
 
@@ -176,6 +181,12 @@ final class AppModel {
         lastSync = UserDefaults.standard.object(forKey: "lastSync") as? Date
 
         hub.onStale = { [weak self] in self?.poll() }
+        // Aqara renewed its tokens: the paired Mac needs the new ones.
+        hub.onConnectionsRenewed = { [weak self] in
+            guard let self else { return }
+            refreshConnections()
+            sync.sendConnections(hub.shareableConnections, userCode: smartLifeUserCode)
+        }
         ACTimerReminders.shared.onSwitchOff = { [weak self] id, state in await self?.switchOffAC(id, state: state) }
         #if SMART_LIFE
         hub.smartLife?.onSmartLifeExpiredChange = { [weak self] expired in
@@ -223,6 +234,7 @@ final class AppModel {
         case "homeassistant": showSettings = true; settingsPath = [.homeAssistant]
         case "hue": showSettings = true; settingsPath = [.hue]
         case "homebridge": showSettings = true; settingsPath = [.homebridge]
+        case "aqara": showSettings = true; settingsPath = [.aqara]
         case "devices": showSettings = true; settingsPath = [.devices]
         case "language": showSettings = true; settingsPath = [.language]
         case "editor": showEditor = true; openEditor()
@@ -566,6 +578,24 @@ final class AppModel {
                     reply(["error": error.localizedDescription])
                 }
             }
+        case "aqara.code":
+            Task { @MainActor in
+                do {
+                    try await requestAqaraCode(Self.aqaraCredentials(message))
+                    reply(["sent": true])
+                } catch {
+                    reply(["error": error.localizedDescription])
+                }
+            }
+        case "aqara.connect":
+            Task { @MainActor in
+                do {
+                    try await connectAqara(Self.aqaraCredentials(message), code: message["code"] as? String ?? "")
+                    reply(hub.servicesInfo)
+                } catch {
+                    reply(["error": error.localizedDescription])
+                }
+            }
         case "homebridge.connect":
             Task { @MainActor in
                 do {
@@ -866,7 +896,7 @@ final class AppModel {
     }
     #endif
 
-    // MARK: - Home Assistant, Hue, Homebridge, Apple Home
+    // MARK: - Home Assistant, Hue, Homebridge, Aqara, Apple Home
 
     func connectHomeAssistant(url: String, token: String) async throws {
         try await hub.connectHomeAssistant(url: url, token: token)
@@ -893,6 +923,24 @@ final class AppModel {
         Haptics.shared.play("success")
     }
 
+    /// Asks Aqara to send a sign-in code to the account.
+    func requestAqaraCode(_ credentials: AqaraService.Credentials) async throws {
+        try await hub.requestAqaraCode(credentials)
+    }
+
+    func connectAqara(_ credentials: AqaraService.Credentials, code: String) async throws {
+        try await hub.connectAqara(credentials, code: code)
+        connectionsChanged()
+        Haptics.shared.play("success")
+    }
+
+    /// The Aqara project's keys and account from an editor message.
+    private static func aqaraCredentials(_ message: [String: Any]) -> AqaraService.Credentials {
+        .init(region: message["region"] as? String ?? "", appId: message["appId"] as? String ?? "",
+              keyId: message["keyId"] as? String ?? "", appKey: message["appKey"] as? String ?? "",
+              account: message["account"] as? String ?? "")
+    }
+
     func disconnect(service: String) {
         hub.disconnect(service: service)
         connectionsChanged()
@@ -913,10 +961,11 @@ final class AppModel {
     /// True when at least one platform's devices can be linked.
     var hasAnyConnection: Bool {
         if case .ready = homeKit { return true }
-        return smartLifeConnected || homeAssistantName != nil || hueName != nil || homebridgeName != nil
+        return smartLifeConnected || homeAssistantName != nil || hueName != nil || homebridgeName != nil || aqaraAccount != nil
     }
     var hueInfo: [String: Any] { hub.hue.info }
     var homebridgeInfo: [String: Any] { hub.homebridge.info }
+    var aqaraInfo: [String: Any] { hub.aqara.info }
 
     private func refreshConnections() {
         let ha = hub.homeAssistant.info
@@ -926,6 +975,9 @@ final class AppModel {
         let homebridge = hub.homebridge.info
         homebridgeName = homebridge["connected"] as? Bool == true ? (homebridge["name"] as? String ?? "Homebridge") : nil
         homebridgeExpired = homebridge["expired"] as? Bool == true
+        let aqara = hub.aqara.info
+        aqaraAccount = aqara["connected"] as? Bool == true ? (aqara["account"] as? String ?? "Aqara") : nil
+        aqaraExpired = aqara["expired"] as? Bool == true
         let info = homeKitService.info
         if !homeKitService.isEnabled {
             homeKit = .off

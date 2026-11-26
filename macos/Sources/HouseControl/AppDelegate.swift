@@ -62,6 +62,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         panel = PanelController(host: host)
         panel.onVisibilityChange = { [weak self] visible in self?.setPolling(visible) }
         hub.onStale = { [weak self] in self?.poll() }
+        // Aqara renewed its tokens: the paired iPhones need the new ones.
+        hub.onConnectionsRenewed = { [weak self] in self?.sync.broadcast() }
         // Smart Life stopped taking this Mac's sign-in, or took it again after a new login.
         smartLife.onSmartLifeExpiredChange = { [weak self] _ in
             guard let self else { return }
@@ -311,7 +313,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         if let section = editorSection { boot["section"] = section }
         switch ProcessInfo.processInfo.environment["HOUSE_OPEN_EDITOR"] {
         case "smartlife": boot["section"] = "service:smartlife"
-        case "homeassistant", "hue", "homebridge", "homekit", "connections":
+        case "homeassistant", "hue", "homebridge", "aqara", "homekit", "connections":
             let section = ProcessInfo.processInfo.environment["HOUSE_OPEN_EDITOR"]!
             boot["section"] = section == "connections" ? "connections" : "service:\(section)"
         default: break
@@ -328,6 +330,13 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     }
 
     /// A platform was connected or disconnected: read the devices again and tell the phones.
+    /// The Aqara project's keys and account from an editor message.
+    private static func aqaraCredentials(_ message: [String: Any]) -> AqaraService.Credentials {
+        .init(region: message["region"] as? String ?? "", appId: message["appId"] as? String ?? "",
+              keyId: message["keyId"] as? String ?? "", appKey: message["appKey"] as? String ?? "",
+              account: message["account"] as? String ?? "")
+    }
+
     private func connectionsChanged() {
         reloadLinks()
         setPolling(false) // reads at once while the panel or the island is open
@@ -594,7 +603,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             host.reply(to: message, smartLife.smartLifeInfo)
             sync.broadcast()
 
-        // Home Assistant, Philips Hue, Homebridge, Apple Home
+        // Home Assistant, Philips Hue, Homebridge, Aqara, Apple Home
         case "services.info":
             host.reply(to: message, hub.servicesInfo)
         case "devices.all":
@@ -631,6 +640,25 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
                     host.reply(to: message, hub.servicesInfo)
                 } catch is HueService.ButtonNotPressed {
                     host.reply(to: message, ["waiting": true])
+                } catch {
+                    host.reply(to: message, ["error": error.localizedDescription])
+                }
+            }
+        case "aqara.code":
+            Task { @MainActor in
+                do {
+                    try await hub.requestAqaraCode(Self.aqaraCredentials(message))
+                    host.reply(to: message, ["sent": true])
+                } catch {
+                    host.reply(to: message, ["error": error.localizedDescription])
+                }
+            }
+        case "aqara.connect":
+            Task { @MainActor in
+                do {
+                    try await hub.connectAqara(Self.aqaraCredentials(message), code: message["code"] as? String ?? "")
+                    connectionsChanged()
+                    host.reply(to: message, hub.servicesInfo)
                 } catch {
                     host.reply(to: message, ["error": error.localizedDescription])
                 }
@@ -946,6 +974,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
                   detail: entry("homebridge")["expired"] as? Bool == true ? "Sign in again"
                     : connected("homebridge") ? entry("homebridge")["name"] as? String ?? "Connected" : "Not connected",
                   connected: connected("homebridge"), expired: entry("homebridge")["expired"] as? Bool == true),
+            .init(id: "aqara", name: "Aqara", symbol: "sensor.fill", tint: .teal,
+                  detail: entry("aqara")["expired"] as? Bool == true ? "Sign in again"
+                    : connected("aqara") ? entry("aqara")["account"] as? String ?? "Connected" : "Not connected",
+                  connected: connected("aqara"), expired: entry("aqara")["expired"] as? Bool == true),
             .init(id: "homekit", name: "Apple Home", symbol: "homekit", tint: .yellow,
                   detail: connected("homekit")
                     ? "\(homeKit["count"] as? Int ?? 0) devices, from \(homeKit["from"] as? String ?? "your iPhone")"

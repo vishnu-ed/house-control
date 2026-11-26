@@ -17,7 +17,7 @@
   },
   {
     "key": "{device} (offline)",
-    "at": "web/src/editor/connections.js:388",
+    "at": "web/src/editor/connections.js:459",
     "placeholders": [
       "device"
     ]
@@ -92,7 +92,7 @@
   },
   {
     "key": "{n} connected",
-    "at": "web/src/editor/connections.js:71",
+    "at": "web/src/editor/connections.js:72",
     "plural": true,
     "one": "{n} connected",
     "placeholders": [
@@ -101,7 +101,7 @@
   },
   {
     "key": "{n} devices",
-    "at": "web/src/editor/connections.js:91",
+    "at": "web/src/editor/connections.js:92",
     "plural": true,
     "one": "{n} device",
     "placeholders": [
@@ -110,7 +110,7 @@
   },
   {
     "key": "{n} devices from {device}",
-    "at": "web/src/editor/connections.js:84",
+    "at": "web/src/editor/connections.js:85",
     "plural": true,
     "one": "{n} device from {device}",
     "placeholders": [
@@ -120,7 +120,7 @@
   },
   {
     "key": "{n} devices from your iPhone",
-    "at": "web/src/editor/connections.js:85",
+    "at": "web/src/editor/connections.js:86",
     "plural": true,
     "one": "{n} device from your iPhone",
     "placeholders": [
@@ -220,7 +220,7 @@
   },
   {
     "key": "{name} · room",
-    "at": "web/src/editor/connections.js:487",
+    "at": "web/src/editor/connections.js:558",
     "placeholders": [
       "name"
     ]
@@ -315,14 +315,14 @@
   },
   {
     "key": "{service} disconnected",
-    "at": "web/src/editor/connections.js:140",
+    "at": "web/src/editor/connections.js:141",
     "placeholders": [
       "service"
     ]
   },
   {
     "key": "{service}: {id} (not found now)",
-    "at": "web/src/editor/connections.js:406",
+    "at": "web/src/editor/connections.js:477",
     "placeholders": [
       "id",
       "service"
@@ -414,15 +414,15 @@
   },
   {
     "key": "A light is missing an \"id\"",
-    "at": "web/src/config.js:162"
+    "at": "web/src/config.js:163"
   },
   {
     "key": "A room is missing an \"id\"",
-    "at": "web/src/config.js:141"
+    "at": "web/src/config.js:142"
   },
   {
     "key": "A scene is missing an \"id\"",
-    "at": "web/src/config.js:187"
+    "at": "web/src/config.js:188"
   },
   {
     "key": "A tap turns on the lights set to On; the next tap, while any of them is on, turns them off again.",
@@ -430,7 +430,7 @@
   },
   {
     "key": "A temperature sensor in the same room. Without one, the AC’s own reading is used, or the temperature is estimated.",
-    "at": "web/src/editor/connections.js:478"
+    "at": "web/src/editor/connections.js:549"
   },
   {
     "key": "AC",
@@ -439,14 +439,14 @@
   },
   {
     "key": "AC \"{id}\" needs \"pos\": [x, z]",
-    "at": "web/src/config.js:181",
+    "at": "web/src/config.js:182",
     "placeholders": [
       "id"
     ]
   },
   {
     "key": "AC \"{id}\" needs \"wall\": one of {walls}",
-    "at": "web/src/config.js:182",
+    "at": "web/src/config.js:183",
     "placeholders": [
       "id",
       "walls"
@@ -454,7 +454,7 @@
   },
   {
     "key": "AC \"{id}\" refers to unknown room \"{room}\"",
-    "at": "web/src/config.js:180",
+    "at": "web/src/config.js:181",
     "placeholders": [
       "id",
       "room"
@@ -518,7 +518,11 @@
   },
   {
     "key": "Access token",
-    "at": "web/src/editor/connections.js:196"
+    "at": "web/src/editor/connections.js:197"
+  },
+  {
+    "key": "Account",
+    "at": "web/src/editor/connections.js:365"
   },
   {
     "key": "Activity",
@@ -589,7 +593,7 @@
   },
   {
     "key": "Address",
-    "at": "web/src/editor/connections.js:195"
+    "at": "web/src/editor/connections.js:196"
   },
   {
     "key": "Advanced: Tuya Cloud project instead",
@@ -625,7 +629,7 @@
   },
   {
     "key": "Air conditioners",
-    "at": "web/src/editor/connections.js:18"
+    "at": "web/src/editor/connections.js:19"
   },
   {
     "key": "Airflow",
@@ -668,7 +672,7 @@
   },
   {
     "key": "An AC is missing an \"id\"",
-    "at": "web/src/config.js:179"
+    "at": "web/src/config.js:180"
   },
   {
     "key": "An AI assistant has access — click to manage",
@@ -684,7 +688,26 @@
   },
   {
     "key": "Apple lets only iPhone, iPad and App Store apps use HomeKit, so the iPhone app switches these devices. On the Mac they show what you set, but stay simulated.",
-    "at": "web/src/editor/connections.js:370"
+    "at": "web/src/editor/connections.js:440"
+  },
+  {
+    "key": "Aqara account",
+    "at": "web/src/editor/connections.js:412"
+  },
+  {
+    "key": "Aqara ended the sign-in. Ask for a new code and sign in again to keep controlling its devices.",
+    "at": "web/src/editor/connections.js:402"
+  },
+  {
+    "key": "Aqara lamps, switches, thermometers and AC controllers, through Aqara’s cloud",
+    "at": "web/src/editor/connections.js:16"
+  },
+  {
+    "key": "Aqara sent a code to {account}",
+    "at": "web/src/editor/connections.js:389",
+    "placeholders": [
+      "account"
+    ]
   },
   {
     "key": "Armchair",
@@ -700,7 +723,7 @@
   },
   {
     "key": "Asking for the devices…",
-    "at": "web/src/editor/connections.js:112"
+    "at": "web/src/editor/connections.js:113"
   },
   {
     "key": "Auto-off timer",
@@ -732,11 +755,11 @@
   },
   {
     "key": "Bridge",
-    "at": "web/src/editor/connections.js:246"
+    "at": "web/src/editor/connections.js:247"
   },
   {
     "key": "Bridge address",
-    "at": "web/src/editor/connections.js:275"
+    "at": "web/src/editor/connections.js:276"
   },
   {
     "key": "Brighter",
@@ -744,7 +767,7 @@
   },
   {
     "key": "brightness",
-    "at": "web/src/editor/connections.js:20"
+    "at": "web/src/editor/connections.js:21"
   },
   {
     "key": "Brightness, temperature and colour per light are kept from the plan file; edit them there for fine control.",
@@ -783,12 +806,24 @@
     "at": "web/src/editor/editor.js:35"
   },
   {
+    "key": "China mainland",
+    "at": "web/src/editor/connections.js:357"
+  },
+  {
+    "key": "Choose the region your Aqara app uses. The keys and the sign-in stay on this Mac (and go to the iPhones you paired, over their encrypted link). Lamps, wall switches, plugs, thermometers, AC controllers, thermostats and air conditioners learned by a hub’s infrared remote appear here; changes made in the Aqara app show up within 12 seconds.",
+    "at": "web/src/editor/connections.js:417"
+  },
+  {
     "key": "Close",
     "at": "web/src/editor/editor.js:1742"
   },
   {
     "key": "Close details",
     "at": "web/src/editor/editor.js:1932"
+  },
+  {
+    "key": "Code",
+    "at": "web/src/editor/connections.js:414"
   },
   {
     "key": "Code & agents",
@@ -800,7 +835,7 @@
   },
   {
     "key": "colour",
-    "at": "web/src/editor/connections.js:20"
+    "at": "web/src/editor/connections.js:21"
   },
   {
     "key": "Colour",
@@ -823,7 +858,7 @@
   },
   {
     "key": "Connect",
-    "at": "web/src/editor/connections.js:184"
+    "at": "web/src/editor/connections.js:185"
   },
   {
     "key": "Connect an assistant",
@@ -831,18 +866,18 @@
   },
   {
     "key": "Connected",
-    "at": "web/src/editor/connections.js:91"
+    "at": "web/src/editor/connections.js:92"
   },
   {
     "key": "Connected to {name}",
-    "at": "web/src/editor/connections.js:178",
+    "at": "web/src/editor/connections.js:179",
     "placeholders": [
       "name"
     ]
   },
   {
     "key": "Connected, but no lamps, air conditioners or temperature sensors were found.",
-    "at": "web/src/editor/connections.js:116"
+    "at": "web/src/editor/connections.js:117"
   },
   {
     "key": "Connected, but this account has no devices yet.",
@@ -850,15 +885,15 @@
   },
   {
     "key": "Connecting works inside the House Control app (this is the browser preview).",
-    "at": "web/src/editor/connections.js:103"
+    "at": "web/src/editor/connections.js:104"
   },
   {
     "key": "Connecting…",
-    "at": "web/src/editor/connections.js:184"
+    "at": "web/src/editor/connections.js:185"
   },
   {
     "key": "Connections",
-    "at": "web/src/editor/connections.js:70"
+    "at": "web/src/editor/connections.js:71"
   },
   {
     "key": "Cooler",
@@ -938,7 +973,7 @@
   },
   {
     "key": "Demo mode",
-    "at": "web/src/editor/connections.js:71"
+    "at": "web/src/editor/connections.js:72"
   },
   {
     "key": "demo|All off",
@@ -1238,7 +1273,7 @@
   },
   {
     "key": "Device",
-    "at": "web/src/editor/connections.js:454"
+    "at": "web/src/editor/connections.js:525"
   },
   {
     "key": "Device IDs and sign-ins never leave the Mac. Cloudflare only relays the encrypted connection.",
@@ -1262,7 +1297,7 @@
   },
   {
     "key": "Disconnect",
-    "at": "web/src/editor/connections.js:133"
+    "at": "web/src/editor/connections.js:134"
   },
   {
     "key": "Done",
@@ -1322,14 +1357,14 @@
   },
   {
     "key": "Duplicate floor id \"{id}\"",
-    "at": "web/src/config.js:125",
+    "at": "web/src/config.js:126",
     "placeholders": [
       "id"
     ]
   },
   {
     "key": "Duplicate id \"{id}\"",
-    "at": "web/src/config.js:117",
+    "at": "web/src/config.js:118",
     "placeholders": [
       "id"
     ]
@@ -1340,7 +1375,7 @@
   },
   {
     "key": "e.g. {example}",
-    "at": "web/src/editor/connections.js:263",
+    "at": "web/src/editor/connections.js:264",
     "placeholders": [
       "example"
     ]
@@ -1378,11 +1413,19 @@
     "at": "web/src/editor/editor.js:1234"
   },
   {
+    "key": "Email or phone number",
+    "at": "web/src/editor/connections.js:412"
+  },
+  {
     "key": "Empty: the home’s wall height ({height} m). Floors stack in this order; the 3D view shows one floor at a time, with the floors under it.",
     "at": "web/src/editor/editor.js:1273",
     "placeholders": [
       "height"
     ]
+  },
+  {
+    "key": "Europe",
+    "at": "web/src/editor/connections.js:356"
   },
   {
     "key": "Every accessory its plugins bring: Govee, Xiaomi, Nest, Sonoff…",
@@ -1501,7 +1544,7 @@
   },
   {
     "key": "Forget this list",
-    "at": "web/src/editor/connections.js:362"
+    "at": "web/src/editor/connections.js:432"
   },
   {
     "key": "Fourth floor",
@@ -1521,7 +1564,7 @@
   },
   {
     "key": "From your iPhone",
-    "at": "web/src/editor/connections.js:359"
+    "at": "web/src/editor/connections.js:429"
   },
   {
     "key": "From Z",
@@ -1533,7 +1576,7 @@
   },
   {
     "key": "Furniture #{n} is on unknown floor \"{floor}\"",
-    "at": "web/src/config.js:192",
+    "at": "web/src/config.js:193",
     "placeholders": [
       "floor",
       "n"
@@ -1549,7 +1592,7 @@
   },
   {
     "key": "Ground floor",
-    "at": "web/src/config.js:66"
+    "at": "web/src/config.js:67"
   },
   {
     "key": "Head, m",
@@ -1566,7 +1609,7 @@
   },
   {
     "key": "Home",
-    "at": "web/src/config.js:212",
+    "at": "web/src/config.js:213",
     "note": "The person's home (also the default name of a new plan)."
   },
   {
@@ -1579,15 +1622,15 @@
   },
   {
     "key": "Homebridge ended the session and asks for a two-factor code. Sign in again to keep controlling its devices.",
-    "at": "web/src/editor/connections.js:327"
+    "at": "web/src/editor/connections.js:328"
   },
   {
     "key": "HomeKit and Matter accessories, through your iPhone",
-    "at": "web/src/editor/connections.js:16"
+    "at": "web/src/editor/connections.js:17"
   },
   {
     "key": "How it works",
-    "at": "web/src/editor/connections.js:365"
+    "at": "web/src/editor/connections.js:435"
   },
   {
     "key": "Icon",
@@ -1700,7 +1743,7 @@
   },
   {
     "key": "In Home Assistant, open your profile (your name at the bottom left) → Security.",
-    "at": "web/src/editor/connections.js:198"
+    "at": "web/src/editor/connections.js:199"
   },
   {
     "key": "In the Smart Life app open Me → ⚙ Settings → Account and Security and copy the User Code at the bottom.",
@@ -1724,7 +1767,7 @@
   },
   {
     "key": "Its lamps, air conditioners and thermometers appear here. Link them like any other device.",
-    "at": "web/src/editor/connections.js:369"
+    "at": "web/src/editor/connections.js:439"
   },
   {
     "key": "Keep editing",
@@ -1739,12 +1782,16 @@
     "at": "web/src/editor/editor.js:45"
   },
   {
+    "key": "Korea",
+    "at": "web/src/editor/connections.js:357"
+  },
+  {
     "key": "Lamp",
     "at": "web/src/editor/editor.js:445"
   },
   {
     "key": "Lamps and ACs stay simulated until you link them: pick one on the plan, then choose its device under “Real device”. One home can mix them all.",
-    "at": "web/src/editor/connections.js:102"
+    "at": "web/src/editor/connections.js:103"
   },
   {
     "key": "Leave all three off for a lamp on a plain smart plug: it is then a simple on/off switch.",
@@ -1768,7 +1815,7 @@
   },
   {
     "key": "Light \"{id}\" has unknown type \"{type}\" (use {types})",
-    "at": "web/src/config.js:164",
+    "at": "web/src/config.js:165",
     "placeholders": [
       "id",
       "type",
@@ -1777,14 +1824,14 @@
   },
   {
     "key": "Light \"{id}\" needs \"pos\": [x, z]",
-    "at": "web/src/config.js:165",
+    "at": "web/src/config.js:166",
     "placeholders": [
       "id"
     ]
   },
   {
     "key": "Light \"{id}\" refers to unknown room \"{room}\"",
-    "at": "web/src/config.js:163",
+    "at": "web/src/config.js:164",
     "placeholders": [
       "id",
       "room"
@@ -1800,7 +1847,7 @@
   },
   {
     "key": "Lights and plugs",
-    "at": "web/src/editor/connections.js:18"
+    "at": "web/src/editor/connections.js:19"
   },
   {
     "key": "Lights off",
@@ -1829,27 +1876,27 @@
   },
   {
     "key": "Loading your devices…",
-    "at": "web/src/editor/connections.js:451"
+    "at": "web/src/editor/connections.js:522"
   },
   {
     "key": "Long-lived access token",
-    "at": "web/src/editor/connections.js:169"
+    "at": "web/src/editor/connections.js:170"
   },
   {
     "key": "Look again",
-    "at": "web/src/editor/connections.js:193"
+    "at": "web/src/editor/connections.js:194"
   },
   {
     "key": "Looking for Home Assistant…",
-    "at": "web/src/editor/connections.js:188"
+    "at": "web/src/editor/connections.js:189"
   },
   {
     "key": "Looking for Homebridge…",
-    "at": "web/src/editor/connections.js:329"
+    "at": "web/src/editor/connections.js:330"
   },
   {
     "key": "Looking for Hue Bridges…",
-    "at": "web/src/editor/connections.js:268"
+    "at": "web/src/editor/connections.js:269"
   },
   {
     "key": "Make a new link; the current one stops working",
@@ -1857,14 +1904,14 @@
   },
   {
     "key": "Matched what it can do: {capabilities}",
-    "at": "web/src/editor/connections.js:442",
+    "at": "web/src/editor/connections.js:513",
     "placeholders": [
       "capabilities"
     ]
   },
   {
     "key": "Matched: an on/off switch",
-    "at": "web/src/editor/connections.js:443"
+    "at": "web/src/editor/connections.js:514"
   },
   {
     "key": "Min / max °C",
@@ -1936,7 +1983,7 @@
   },
   {
     "key": "No bridge found by itself. Type its address below (the Hue app shows it under Settings → My Hue system).",
-    "at": "web/src/editor/connections.js:272"
+    "at": "web/src/editor/connections.js:273"
   },
   {
     "key": "No developer mode? “Copy for a chat” works in any ChatGPT conversation that can browse.",
@@ -1956,15 +2003,15 @@
   },
   {
     "key": "Nobody pressed the button in time. Try again.",
-    "at": "web/src/editor/connections.js:217"
+    "at": "web/src/editor/connections.js:218"
   },
   {
     "key": "None — estimated",
-    "at": "web/src/editor/connections.js:393"
+    "at": "web/src/editor/connections.js:464"
   },
   {
     "key": "None found by itself. Type its address below.",
-    "at": "web/src/editor/connections.js:192"
+    "at": "web/src/editor/connections.js:193"
   },
   {
     "key": "North wall",
@@ -1979,11 +2026,11 @@
   },
   {
     "key": "Not connected",
-    "at": "web/src/editor/connections.js:87"
+    "at": "web/src/editor/connections.js:88"
   },
   {
     "key": "Not linked — simulated",
-    "at": "web/src/editor/connections.js:393"
+    "at": "web/src/editor/connections.js:464"
   },
   {
     "key": "Nothing selected",
@@ -2020,11 +2067,11 @@
   },
   {
     "key": "offline",
-    "at": "web/src/editor/connections.js:455"
+    "at": "web/src/editor/connections.js:526"
   },
   {
     "key": "Offline",
-    "at": "web/src/editor/connections.js:122"
+    "at": "web/src/editor/connections.js:123"
   },
   {
     "key": "On",
@@ -2037,11 +2084,11 @@
   },
   {
     "key": "On the iPhone: House Control → Settings → Apple Home → Connect, and allow access to your Home data.",
-    "at": "web/src/editor/connections.js:368"
+    "at": "web/src/editor/connections.js:438"
   },
   {
     "key": "On your network",
-    "at": "web/src/editor/connections.js:187"
+    "at": "web/src/editor/connections.js:188"
   },
   {
     "key": "On/off button",
@@ -2049,7 +2096,7 @@
   },
   {
     "key": "On/off sends the linked Smart Life Tap-to-Run IR commands. Power state is estimated.",
-    "at": "web/src/editor/connections.js:456"
+    "at": "web/src/editor/connections.js:527"
   },
   {
     "key": "One big room",
@@ -2061,7 +2108,7 @@
   },
   {
     "key": "Online",
-    "at": "web/src/editor/connections.js:122"
+    "at": "web/src/editor/connections.js:123"
   },
   {
     "key": "Only apps on this Mac can open it: Claude Code, Cursor, VS Code, LM Studio, your own scripts. See **{tab}** below.",
@@ -2084,7 +2131,7 @@
   },
   {
     "key": "Open Connections",
-    "at": "web/src/editor/connections.js:421"
+    "at": "web/src/editor/connections.js:492"
   },
   {
     "key": "Open passage",
@@ -2095,12 +2142,16 @@
     "at": "web/src/agent/console.js:51"
   },
   {
+    "key": "Open the project’s App ID, Key ID and App Key and copy them here.",
+    "at": "web/src/editor/connections.js:406"
+  },
+  {
     "key": "Opening",
     "at": "web/src/editor/editor.js:1386"
   },
   {
     "key": "Opening #{n} is on unknown floor \"{floor}\"",
-    "at": "web/src/config.js:155",
+    "at": "web/src/config.js:156",
     "placeholders": [
       "floor",
       "n"
@@ -2108,14 +2159,14 @@
   },
   {
     "key": "Opening #{n} must be axis-aligned",
-    "at": "web/src/config.js:154",
+    "at": "web/src/config.js:155",
     "placeholders": [
       "n"
     ]
   },
   {
     "key": "Opening #{n} needs \"from\" and \"to\" points",
-    "at": "web/src/config.js:153",
+    "at": "web/src/config.js:154",
     "placeholders": [
       "n"
     ]
@@ -2126,7 +2177,7 @@
   },
   {
     "key": "Or by address",
-    "at": "web/src/editor/connections.js:274"
+    "at": "web/src/editor/connections.js:275"
   },
   {
     "key": "Or in Terminal: {command}",
@@ -2160,31 +2211,31 @@
   },
   {
     "key": "Pair",
-    "at": "web/src/editor/connections.js:264",
+    "at": "web/src/editor/connections.js:265",
     "note": "Button: pair with this Hue Bridge."
   },
   {
     "key": "Pair your iPhone with this Mac: right-click the menu bar icon → Pair Phone….",
-    "at": "web/src/editor/connections.js:367"
+    "at": "web/src/editor/connections.js:437"
   },
   {
     "key": "Paired with {name}",
-    "at": "web/src/editor/connections.js:227",
+    "at": "web/src/editor/connections.js:228",
     "placeholders": [
       "name"
     ]
   },
   {
     "key": "Paired with the Hue Bridge",
-    "at": "web/src/editor/connections.js:227"
+    "at": "web/src/editor/connections.js:228"
   },
   {
     "key": "Pairing",
-    "at": "web/src/editor/connections.js:251"
+    "at": "web/src/editor/connections.js:252"
   },
   {
     "key": "Password",
-    "at": "web/src/editor/connections.js:339"
+    "at": "web/src/editor/connections.js:340"
   },
   {
     "key": "Paste it into any assistant with your request — {example}.",
@@ -2212,7 +2263,7 @@
   },
   {
     "key": "Plan \"{plan}\" is not valid JSON: {error}",
-    "at": "web/src/config.js:95",
+    "at": "web/src/config.js:96",
     "placeholders": [
       "error",
       "plan"
@@ -2220,7 +2271,7 @@
   },
   {
     "key": "Plan \"{plan}\" not found (HTTP {status})",
-    "at": "web/src/config.js:90",
+    "at": "web/src/config.js:91",
     "placeholders": [
       "plan",
       "status"
@@ -2236,11 +2287,11 @@
   },
   {
     "key": "Plan must be a JSON object",
-    "at": "web/src/config.js:111"
+    "at": "web/src/config.js:112"
   },
   {
     "key": "Plan needs at least one room in \"rooms\"",
-    "at": "web/src/config.js:112"
+    "at": "web/src/config.js:113"
   },
   {
     "key": "Plant",
@@ -2260,7 +2311,7 @@
   },
   {
     "key": "Press the round button on the bridge",
-    "at": "web/src/editor/connections.js:254"
+    "at": "web/src/editor/connections.js:255"
   },
   {
     "key": "Private by design",
@@ -2272,7 +2323,7 @@
   },
   {
     "key": "Real device",
-    "at": "web/src/editor/connections.js:419"
+    "at": "web/src/editor/connections.js:490"
   },
   {
     "key": "Real devices",
@@ -2292,7 +2343,11 @@
   },
   {
     "key": "Refresh devices",
-    "at": "web/src/editor/connections.js:132"
+    "at": "web/src/editor/connections.js:133"
+  },
+  {
+    "key": "Region",
+    "at": "web/src/editor/connections.js:407"
   },
   {
     "key": "Remove",
@@ -2331,14 +2386,14 @@
   },
   {
     "key": "Room \"{id}\" has an empty rect",
-    "at": "web/src/config.js:145",
+    "at": "web/src/config.js:146",
     "placeholders": [
       "id"
     ]
   },
   {
     "key": "Room \"{id}\" is on unknown floor \"{floor}\"",
-    "at": "web/src/config.js:146",
+    "at": "web/src/config.js:147",
     "placeholders": [
       "floor",
       "id"
@@ -2346,7 +2401,7 @@
   },
   {
     "key": "Room \"{id}\" needs \"rect\": [x, z, width, depth]",
-    "at": "web/src/config.js:143",
+    "at": "web/src/config.js:144",
     "placeholders": [
       "id"
     ]
@@ -2369,7 +2424,7 @@
   },
   {
     "key": "Room temperature",
-    "at": "web/src/editor/connections.js:476"
+    "at": "web/src/editor/connections.js:547"
   },
   {
     "key": "Rooms",
@@ -2386,6 +2441,10 @@
   {
     "key": "Runs on this Mac. No House Control server, no account, nothing stored anywhere else.",
     "at": "web/src/agent/console.js:78"
+  },
+  {
+    "key": "Russia",
+    "at": "web/src/editor/connections.js:357"
   },
   {
     "key": "Save",
@@ -2441,26 +2500,38 @@
   },
   {
     "key": "Selected",
-    "at": "web/src/editor/connections.js:191"
+    "at": "web/src/editor/connections.js:192"
+  },
+  {
+    "key": "Send a new code",
+    "at": "web/src/editor/connections.js:391"
+  },
+  {
+    "key": "Send code",
+    "at": "web/src/editor/connections.js:391"
+  },
+  {
+    "key": "Sending…",
+    "at": "web/src/editor/connections.js:391"
   },
   {
     "key": "sent {time}",
-    "at": "web/src/editor/connections.js:361",
+    "at": "web/src/editor/connections.js:431",
     "placeholders": [
       "time"
     ]
   },
   {
     "key": "Server",
-    "at": "web/src/editor/connections.js:164"
+    "at": "web/src/editor/connections.js:165"
   },
   {
     "key": "Set it up on your iPhone",
-    "at": "web/src/editor/connections.js:365"
+    "at": "web/src/editor/connections.js:435"
   },
   {
     "key": "Set up on your iPhone",
-    "at": "web/src/editor/connections.js:83"
+    "at": "web/src/editor/connections.js:84"
   },
   {
     "key": "Settings and floor plans",
@@ -2495,8 +2566,16 @@
     "at": "web/src/editor/editor.js:44"
   },
   {
+    "key": "Sign in",
+    "at": "web/src/editor/connections.js:400"
+  },
+  {
     "key": "Sign in again",
-    "at": "web/src/editor/connections.js:88"
+    "at": "web/src/editor/connections.js:89"
+  },
+  {
+    "key": "Sign in at developer.aqara.com with your Aqara account and create a project (free).",
+    "at": "web/src/editor/connections.js:405"
   },
   {
     "key": "Sign in with the Smart Life app",
@@ -2516,7 +2595,7 @@
   },
   {
     "key": "signed in as {user}",
-    "at": "web/src/editor/connections.js:289",
+    "at": "web/src/editor/connections.js:290",
     "placeholders": [
       "user"
     ]
@@ -2527,12 +2606,16 @@
     "note": "Window sill height, in metres."
   },
   {
-    "key": "Simulated. Connect Smart Life, Home Assistant, Philips Hue, Homebridge or Apple Home to control the real one.",
-    "at": "web/src/editor/connections.js:420"
+    "key": "Simulated. Connect Smart Life, Home Assistant, Philips Hue, Homebridge, Aqara or Apple Home to control the real one.",
+    "at": "web/src/editor/connections.js:491"
   },
   {
     "key": "Singapore",
     "at": "web/src/editor/editor.js:35"
+  },
+  {
+    "key": "Singapore (Asia, India, Oceania)",
+    "at": "web/src/editor/connections.js:356"
   },
   {
     "key": "Sleep",
@@ -2634,7 +2717,7 @@
   },
   {
     "key": "Switched from your iPhone; simulated on this Mac.",
-    "at": "web/src/editor/connections.js:457"
+    "at": "web/src/editor/connections.js:528"
   },
   {
     "key": "Table lamp",
@@ -2671,11 +2754,11 @@
   },
   {
     "key": "Temperature sensors",
-    "at": "web/src/editor/connections.js:18"
+    "at": "web/src/editor/connections.js:19"
   },
   {
     "key": "That code did not work. Enter the current one.",
-    "at": "web/src/editor/connections.js:311"
+    "at": "web/src/editor/connections.js:312"
   },
   {
     "key": "The assistant reads the guide behind the link and opens the matching action links. Watch them land below.",
@@ -2683,7 +2766,7 @@
   },
   {
     "key": "The big button on top of the Hue Bridge lets one app in for 30 seconds. House Control keeps the key it gets, on this Mac.",
-    "at": "web/src/editor/connections.js:259"
+    "at": "web/src/editor/connections.js:260"
   },
   {
     "key": "The code expired. Press “Show QR code” again.",
@@ -2703,15 +2786,15 @@
   },
   {
     "key": "The sign-in stays on this Mac (and goes to the iPhones you paired, over their encrypted link), so House Control can sign in again when Homebridge’s session runs out. Lamps, plugs, switches, air conditioners, thermostats and thermometers appear here.",
-    "at": "web/src/editor/connections.js:347"
+    "at": "web/src/editor/connections.js:348"
   },
   {
     "key": "The token stays on this Mac (and goes to the iPhones you paired, over their encrypted link). Lights, switches, climate devices and temperature sensors appear here.",
-    "at": "web/src/editor/connections.js:202"
+    "at": "web/src/editor/connections.js:203"
   },
   {
     "key": "Thermometer",
-    "at": "web/src/editor/connections.js:477"
+    "at": "web/src/editor/connections.js:548"
   },
   {
     "key": "Third floor",
@@ -2719,11 +2802,11 @@
   },
   {
     "key": "This device was not found in its platform right now.",
-    "at": "web/src/editor/connections.js:450"
+    "at": "web/src/editor/connections.js:521"
   },
   {
     "key": "This Homebridge has no sign-in: nothing else to enter.",
-    "at": "web/src/editor/connections.js:340"
+    "at": "web/src/editor/connections.js:341"
   },
   {
     "key": "This Mac",
@@ -2778,7 +2861,7 @@
   },
   {
     "key": "Try again",
-    "at": "web/src/editor/connections.js:257"
+    "at": "web/src/editor/connections.js:258"
   },
   {
     "key": "Turn 90°",
@@ -2794,7 +2877,7 @@
   },
   {
     "key": "Turn on accessory control if it is off: Settings → Startup & Environment → “Enable UI Accessory Control (-I)”, then restart Homebridge.",
-    "at": "web/src/editor/connections.js:346"
+    "at": "web/src/editor/connections.js:347"
   },
   {
     "key": "Tuya, Smart Life and the many brands built on them",
@@ -2806,7 +2889,7 @@
   },
   {
     "key": "Two-factor code",
-    "at": "web/src/editor/connections.js:341"
+    "at": "web/src/editor/connections.js:342"
   },
   {
     "key": "Type",
@@ -2818,7 +2901,7 @@
   },
   {
     "key": "Under “Long-lived access tokens” press Create token, name it “House Control”, copy it here.",
-    "at": "web/src/editor/connections.js:199"
+    "at": "web/src/editor/connections.js:200"
   },
   {
     "key": "Undo",
@@ -2831,6 +2914,10 @@
   {
     "key": "Undo home edit",
     "at": "web/src/agent/console.js:72"
+  },
+  {
+    "key": "United States (the Americas)",
+    "at": "web/src/editor/connections.js:356"
   },
   {
     "key": "unsaved changes",
@@ -2857,12 +2944,12 @@
   },
   {
     "key": "Use",
-    "at": "web/src/editor/connections.js:191",
+    "at": "web/src/editor/connections.js:192",
     "note": "Button: use this server address."
   },
   {
     "key": "Use the address and the sign-in of Homebridge’s web page (port 8581 unless you changed it).",
-    "at": "web/src/editor/connections.js:345"
+    "at": "web/src/editor/connections.js:346"
   },
   {
     "key": "Use this Mac only",
@@ -2881,7 +2968,7 @@
   },
   {
     "key": "User name",
-    "at": "web/src/editor/connections.js:338"
+    "at": "web/src/editor/connections.js:339"
   },
   {
     "key": "Vanity",
@@ -2889,14 +2976,14 @@
   },
   {
     "key": "version {version}",
-    "at": "web/src/editor/connections.js:164",
+    "at": "web/src/editor/connections.js:165",
     "placeholders": [
       "version"
     ]
   },
   {
     "key": "waiting {seconds} s",
-    "at": "web/src/editor/connections.js:255",
+    "at": "web/src/editor/connections.js:256",
     "placeholders": [
       "seconds"
     ]
@@ -2955,7 +3042,7 @@
   },
   {
     "key": "white temperature",
-    "at": "web/src/editor/connections.js:20"
+    "at": "web/src/editor/connections.js:21"
   },
   {
     "key": "White temperature",
@@ -2999,6 +3086,10 @@
   {
     "key": "Your 3D home",
     "at": "web/src/agent/console.js:68"
+  },
+  {
+    "key": "Your Aqara developer project",
+    "at": "web/src/editor/connections.js:403"
   },
   {
     "key": "Your other device saved a newer plan. Saving here replaces it.",

@@ -1,6 +1,6 @@
 # Connecting real devices
 
-House Control links the lamps, plugs and air conditioners of your floor plan to real devices on five platforms.
+House Control links the lamps, plugs and air conditioners of your floor plan to real devices on six platforms.
 One home can mix them: Hue lamps, a Home Assistant air conditioner, a Smart Life plug and a Homebridge accessory side
 by side.
 Everything you do not link stays simulated.
@@ -11,9 +11,10 @@ Everything you do not link stays simulated.
 | **Home Assistant** | ✓ | ✓ (from the Mac) | Your server's API, on your network | A long-lived access token |
 | **Philips Hue** | ✓ | ✓ (from the Mac) | The Hue Bridge's own API, on your network | Press the bridge's button once |
 | **Homebridge** | ✓ | ✓ (from the Mac) | The Homebridge UI's API, on your network | The user name and password of its web page |
+| **Aqara** | ✓ | ✓ | Aqara's cloud (Aqara Open API) | A free project on developer.aqara.com and your Aqara account |
 | **Apple Home** | Linking only | ✓ | HomeKit, on the iPhone | Allow access to your Home data |
 
-On the Mac all five are set up in the editor: right-click the menu bar icon → **Edit Home… → Connections**. Then
+On the Mac all six are set up in the editor: right-click the menu bar icon → **Edit Home… → Connections**. Then
 select a lamp or an AC on the plan, choose its device under **Real device**, and press **Save & apply**. Picking a
 lamp fills in what it can do (dimming, white temperature, colour); picking an AC takes over its temperature range.
 
@@ -92,6 +93,40 @@ again when one runs out. An account with two-factor sign-in cannot be renewed wi
 then say **Sign in again**. A separate Homebridge user without two-factor sign-in for House Control avoids that.
 Changes made in the Homebridge UI, in Apple Home or by an automation arrive at once over the UI's live channel.
 
+## Aqara
+
+Aqara hubs (M1S, M2, M3, E1…) have no local API, so House Control talks to **Aqara's cloud** through the Aqara
+Open API — the same one Aqara's own Home Assistant integration uses. That needs a free developer project of your
+own, set up once:
+
+1. Sign in at [developer.aqara.com](https://developer.aqara.com) with your Aqara account and create a project
+   (the free tier is enough). In the project, find its **App ID**, **Key ID** and **App Key**.
+2. In House Control: **Connections → Aqara** (on the iPhone: **Settings → Aqara**). Choose the **region** your
+   Aqara app uses (accounts in India and most of Asia are usually on **Singapore**) and paste the three keys.
+3. Enter the email address or phone number of your Aqara account (phone numbers with their country code) and
+   press **Send code**. Aqara emails or texts a code; enter it and press **Sign in**.
+
+| Aqara device | In House Control |
+| --- | --- |
+| Bulbs, ceiling lights, LED strip and dimmer drivers (T1, H1, T2, L1-350…) | A lamp: on/off, brightness, white temperature and colour as the model has them |
+| Wall switches and relays (H1, D1, T1, E1…) | One lamp per channel (a three-gang switch gives three), named as in the Aqara app |
+| Smart plugs and wall outlets | A lamp on a plug (show it as an outlet if you like) |
+| Temperature and humidity sensors, TVOC monitor | A thermometer for an AC's room |
+| AC Partner P3 | An air conditioner: power, cool / heat / dry / fan / auto, target, fan speed, swing, and the P3's own thermometer |
+| AC controllers and older AC Partners (`lumi.airrtc.tcpecn*`, `lumi.acpartner.*`) | An air conditioner, through the controller's combined AC state |
+| Thermostat Partner T1, Thermostat S3 | An air conditioner: power, its modes, target, fan speed, room temperature |
+| An air conditioner learned by a hub's infrared remote (M2, M3) | An air conditioner: power, mode, target, fan speed, swing |
+
+Aqara's cloud does not push changes to an app, so House Control reads the linked devices every 12 seconds while
+the panel or the island is open, as it does for Smart Life. The sign-in lasts 30 days and House Control renews it by
+itself when it runs out; only if the app goes unused for another 30 days after that do Settings and the editor
+say **Sign in again**. The connection (the project's keys and the tokens) travels between a Mac and its iPhones like
+Home Assistant's; when one of them renews the tokens it sends the new ones to the other.
+
+If Aqara says the account does not exist, the region is wrong: pick the one your Aqara app shows under its
+account settings. If it turns the keys down, copy them again from the project page — the Key ID usually starts
+with `K.`.
+
 ## Lamps and outlets
 
 Most smart plugs power a lamp, so a plug is linked as a lamp that switches on and off, and looks like one. When it
@@ -156,9 +191,9 @@ See [tools/lab/README.md](../tools/lab/README.md).
 
 Credentials stay on your devices. On the Mac they are in `~/Library/Application Support/HouseControl/` (readable only by you):
 `homeassistant.json` (address and token), `hue.json` (bridge address, key and certificate fingerprint), `homebridge.json` (the Homebridge UI's address, user
-name, password and session token) and
+name, password and session token), `aqara.json` (your Aqara project's keys, the account and its tokens) and
 `homekit-devices.json` (the device list your iPhone sent: names and HomeKit ids, no credentials).
 On the iPhone they are in the Keychain. **Disconnect** deletes them, on both when they are paired. A Mac and its
-paired iPhones exchange the Home Assistant, Hue and Homebridge connections over their encrypted link. Nothing goes through a server of ours — there is none.
+paired iPhones exchange the Home Assistant, Hue, Homebridge and Aqara connections over their encrypted link. Aqara devices are reached through Aqara's cloud; nothing goes through a server of ours — there is none.
 
 When something does not react, **Reveal Device Log** in the menu bar icon's menu shows each command and the answer.

@@ -1,5 +1,5 @@
 // The editor's "Connections": the smart home platforms House Control can link the plan's
-// lamps and ACs to (Smart Life, Home Assistant, Philips Hue, Homebridge, Apple Home), the screens that
+// lamps and ACs to (Smart Life, Home Assistant, Philips Hue, Homebridge, Aqara, Apple Home), the screens that
 // connect each one, and the pickers that link a lamp or an AC to one of their devices.
 import { h } from '../ui/dom.js';
 import { icon } from '../ui/icons.js';
@@ -7,12 +7,13 @@ import { isNative, call } from '../bridge.js';
 import { SERVICES, linkOf } from '../config.js';
 import { t, tn, lang, locale } from '../i18n.js';
 
-const ORDER = ['smartlife', 'homeassistant', 'hue', 'homebridge', 'homekit'];
+const ORDER = ['smartlife', 'homeassistant', 'hue', 'homebridge', 'aqara', 'homekit'];
 const LOOK = {
   smartlife: { icon: 'plug', tint: '#ff7a3d', blurb: t('Tuya, Smart Life and the many brands built on them') },
   homeassistant: { icon: 'homeassistant', tint: '#18bcf2', blurb: t('Everything it runs: Zigbee, Matter, Nest, Xiaomi, Sonoff…') },
   hue: { icon: 'bulb', tint: '#c38bff', blurb: t('A Hue Bridge on this network. No account needed') },
   homebridge: { icon: 'homebridge', tint: '#8f6bff', blurb: t('Every accessory its plugins bring: Govee, Xiaomi, Nest, Sonoff…') },
+  aqara: { icon: 'aqara', tint: '#2fb5a8', blurb: t('Aqara lamps, switches, thermometers and AC controllers, through Aqara’s cloud') },
   homekit: { icon: 'home', tint: '#ffb340', blurb: t('HomeKit and Matter accessories, through your iPhone') },
 };
 const KIND_TITLES = { light: t('Lights and plugs'), ac: t('Air conditioners'), sensor: t('Temperature sensors') };
@@ -85,9 +86,9 @@ export function createConnections({ rerender, toast, usedBy, onOpen }) {
         : tn(info.count, '{n} device from your iPhone', '{n} devices from your iPhone');
     }
     if (!info.connected) return t('Not connected');
-    if (id === 'homebridge' && info.expired) return t('Sign in again');
+    if ((id === 'homebridge' || id === 'aqara') && info.expired) return t('Sign in again');
     const count = devicesOf(id).length;
-    const name = ['homeassistant', 'hue', 'homebridge'].includes(id) ? info.name : id === 'smartlife' ? info.account : '';
+    const name = ['homeassistant', 'hue', 'homebridge'].includes(id) ? info.name : ['smartlife', 'aqara'].includes(id) ? info.account : '';
     return [name, state.devices ? tn(count, '{n} device', '{n} devices') : null].filter(Boolean).join(' · ') || t('Connected');
   }
 
@@ -348,6 +349,75 @@ export function createConnections({ rerender, toast, usedBy, onOpen }) {
     ];
   }
 
+  /* ---------- Aqara ---------- */
+
+  // Aqara's regions, as the native side knows them (AqaraService.regions).
+  const AQARA_REGIONS = [
+    ['sg', t('Singapore (Asia, India, Oceania)')], ['usa', t('United States (the Americas)')], ['ger', t('Europe')],
+    ['cn', t('China mainland')], ['kr', t('Korea')], ['ru', t('Russia')],
+  ];
+  const aq = { region: 'sg', appId: '', keyId: '', appKey: '', account: '', code: '', sent: false, error: null, busy: false };
+
+  function aqara() {
+    const info = state.info.aqara || {};
+    if (info.connected && !info.expired) {
+      if (!state.devices && !state.loading) setTimeout(() => load(), 0);
+      return [connectedHeader('aqara', t('Account'), info.account, info.regionName || ''), deviceList('aqara')];
+    }
+    if (info.expired && !aq.account) { aq.account = info.account || ''; aq.region = info.region || aq.region; }
+    const field = (attrs, key) => {
+      const input = h('input', { ...attrs, value: aq[key] });
+      input.addEventListener('input', () => { aq[key] = input.value; send.disabled = !ready(); signIn.disabled = !canSignIn(); });
+      return input;
+    };
+    const region = h('select', { onchange: (e) => { aq.region = e.target.value; } },
+      AQARA_REGIONS.map(([id, name]) => h('option', { value: id, selected: id === aq.region }, name)));
+    const ready = () => isNative && !aq.busy && aq.appId.trim() && aq.keyId.trim() && aq.appKey.trim() && aq.account.trim();
+    const canSignIn = () => ready() && aq.sent && aq.code.trim().length >= 4;
+    const keys = () => ({ region: aq.region, appId: aq.appId, keyId: aq.keyId, appKey: aq.appKey, account: aq.account });
+    const run = async (work) => {
+      aq.busy = true; aq.error = null; rerender();
+      try { await work(); } catch (e) { aq.error = e.message; }
+      aq.busy = false;
+      rerender();
+    };
+    const send = h('button.btn.wide', {
+      disabled: !ready(),
+      onclick: () => run(async () => {
+        await call('aqara.code', keys());
+        aq.sent = true;
+        toast(t('Aqara sent a code to {account}', { account: aq.account.trim() }));
+      }),
+    }, aq.busy && !aq.sent ? t('Sending…') : aq.sent ? t('Send a new code') : t('Send code'));
+    const signIn = h('button.btn.primary.wide', {
+      disabled: !canSignIn(),
+      onclick: () => run(async () => {
+        state.info = await call('aqara.connect', { ...keys(), code: aq.code });
+        Object.assign(aq, { code: '', sent: false, appKey: '' });
+        toast(t('Connected to {name}', { name: 'Aqara' }));
+        await load();
+      }),
+    }, aq.busy && aq.sent ? t('Connecting…') : t('Sign in'));
+    return [
+      info.expired ? h('p.note.bad', t('Aqara ended the sign-in. Ask for a new code and sign in again to keep controlling its devices.')) : null,
+      section(t('Your Aqara developer project'),
+        h('ol.steps',
+          h('li', t('Sign in at developer.aqara.com with your Aqara account and create a project (free).')),
+          h('li', t('Open the project’s App ID, Key ID and App Key and copy them here.'))),
+        h('label.field', h('span', t('Region')), region),
+        h('label.field', h('span', 'App ID'), field({ type: 'text', spellcheck: 'false', autocomplete: 'off' }, 'appId')),
+        h('label.field', h('span', 'Key ID'), field({ type: 'text', spellcheck: 'false', autocomplete: 'off', placeholder: 'K.…' }, 'keyId')),
+        h('label.field', h('span', 'App Key'), field({ type: 'password', autocomplete: 'off' }, 'appKey'))),
+      section(t('Sign in'),
+        h('label.field', h('span', t('Aqara account')), field({ type: 'text', spellcheck: 'false', autocomplete: 'username', placeholder: t('Email or phone number') }, 'account')),
+        send,
+        aq.sent ? h('label.field', h('span', t('Code')), field({ type: 'text', inputmode: 'numeric', autocomplete: 'one-time-code', maxlength: 8, placeholder: '123456' }, 'code')) : null,
+        aq.sent ? signIn : null,
+        aq.error ? h('p.note.bad', aq.error) : null,
+        h('p.note', t('Choose the region your Aqara app uses. The keys and the sign-in stay on this Mac (and go to the iPhones you paired, over their encrypted link). Lamps, wall switches, plugs, thermometers, AC controllers, thermostats and air conditioners learned by a hub’s infrared remote appear here; changes made in the Aqara app show up within 12 seconds.'))),
+    ];
+  }
+
   /* ---------- Apple Home ---------- */
 
   function homeKit() {
@@ -378,6 +448,7 @@ export function createConnections({ rerender, toast, usedBy, onOpen }) {
     if (id === 'homeassistant') return homeAssistant();
     if (id === 'hue') return hue();
     if (id === 'homebridge') return homebridge();
+    if (id === 'aqara') return aqara();
     return homeKit();
   }
 
@@ -417,7 +488,7 @@ export function createConnections({ rerender, toast, usedBy, onOpen }) {
     const current = link ? `${link.service}|${link.id}` : '';
     if (!anyConnected()) {
       return section(t('Real device'),
-        h('p.note', t('Simulated. Connect Smart Life, Home Assistant, Philips Hue, Homebridge or Apple Home to control the real one.')),
+        h('p.note', t('Simulated. Connect Smart Life, Home Assistant, Philips Hue, Homebridge, Aqara or Apple Home to control the real one.')),
         h('button.btn.wide', { onclick: () => onOpen(null) }, icon('link', 14), t('Open Connections')));
     }
     if (!state.devices && !state.loading) setTimeout(() => load({ quiet: true }), 0);
