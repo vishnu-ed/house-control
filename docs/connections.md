@@ -114,6 +114,7 @@ own, set up once:
 | Temperature and humidity sensors, TVOC monitor | A thermometer for an AC's room |
 | AC Partner P3 | An air conditioner: power, cool / heat / dry / fan / auto, target, fan speed, swing, and the P3's own thermometer |
 | AC controllers and older AC Partners (`lumi.airrtc.tcpecn*`, `lumi.acpartner.*`) | An air conditioner, through the controller's combined AC state |
+| VRF AC controller (`lumi.airrtc.vrfegl01`) | One air conditioner per indoor unit of the VRF system, named as in the Aqara app |
 | Thermostat Partner T1, Thermostat S3 | An air conditioner: power, its modes, target, fan speed, room temperature |
 | An air conditioner learned by a hub's infrared remote (M2, M3) | An air conditioner: power, mode, target, fan speed, swing |
 

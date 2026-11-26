@@ -137,6 +137,7 @@ enum AqaraMapper {
         if model == "lumi.aircondition.acn05" { return [Target(name: name, profile: .partnerP3)] }
         if let ac = acStateModels[model] { return [Target(name: name, profile: .acState(resource: ac.resource, room: ac.room))] }
         if let split = splitModels[model] { return [Target(name: name, profile: .split(split))] }
+        if model == "lumi.airrtc.vrfegl01" { return vrfUnits(name: name, values: values, names: names) }
         if isInfraredAC(model) { return [Target(name: name, profile: .infrared)] }
 
         if isLightModel(model) {
@@ -162,6 +163,17 @@ enum AqaraMapper {
 
         if values["0.1.85"] != nil { return [Target(name: name, profile: .sensor)] }
         return []
+    }
+
+    /// The VRF AC controller runs a whole VRF system's indoor units: `13.1.85` says how many,
+    /// and unit n has its own 32-bit ac_state in `14.n.85`. Each unit is an AC of its own.
+    static func vrfUnits(name: String, values: [String: String], names: [String: String]) -> [Target] {
+        var count = values["13.1.85"].flatMap(Int.init) ?? 0
+        if count <= 0 { count = (1...64).filter { values["14.\($0).85"] != nil }.max() ?? 0 }
+        return (1...max(1, min(count, 64))).map { n in
+            let resource = "14.\(n).85"
+            return Target(suffix: resource, name: names[resource] ?? "\(name) \(n)", profile: .acState(resource: resource, room: nil))
+        }
     }
 
     /// The resources to read for a profile.

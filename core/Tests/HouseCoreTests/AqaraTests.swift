@@ -125,6 +125,19 @@ final class AqaraTests: XCTestCase {
         XCTAssertEqual(AqaraMapper.remoteKey(state: ["on": false], fanLetter: "L"), "P1")
     }
 
+    func testVrfControllerGivesOneAcPerIndoorUnit() throws {
+        let units = AqaraMapper.targets(model: "lumi.airrtc.vrfegl01", name: "VRF",
+                                        values: ["13.1.85": "3", "14.1.85": "285219073", "14.2.85": "0", "14.3.85": "0"],
+                                        names: ["14.2.85": "Master bedroom"])
+        XCTAssertEqual(units.map(\.suffix), ["14.1.85", "14.2.85", "14.3.85"])
+        XCTAssertEqual(units.map(\.name), ["VRF 1", "Master bedroom", "VRF 3"])
+        XCTAssertEqual(units.map(\.profile.kind), [.ac, .ac, .ac])
+        XCTAssertEqual(units[1].profile, .acState(resource: "14.2.85", room: nil))
+        // Without a unit count, the units it reports decide.
+        let reported = AqaraMapper.targets(model: "lumi.airrtc.vrfegl01", name: "VRF", values: ["14.1.85": "0", "14.4.85": "0"])
+        XCTAssertEqual(reported.count, 4)
+    }
+
     func testThermostatPartnerWrites() throws {
         let targets = AqaraMapper.targets(model: "aqara.airrtc.acn02", name: "Thermostat", values: [:])
         guard case .split(let t1) = targets.first?.profile else { return XCTFail("not a thermostat") }

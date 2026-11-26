@@ -11,7 +11,8 @@ What changed in each release of House Control. The Mac app is on
   in to Aqara's cloud with the keys of a free project on developer.aqara.com and a code Aqara sends to your account.
   Aqara bulbs, light drivers and strips (with brightness, white temperature and colour where they have them), every
   channel of a wall switch or relay, smart plugs, thermometers, the AC Partner P3, Aqara's AC controllers and
-  thermostats, and air conditioners learned by an M2 or M3 hub's infrared remote can then be linked — on the Mac as
+  thermostats, every indoor unit behind Aqara's VRF controller, and air conditioners learned by an M2 or M3 hub's
+  infrared remote can then be linked — on the Mac as
   well as the iPhone. Changes made in the Aqara app show up within 12 seconds. The sign-in renews itself and
   travels between a Mac and its iPhones like Home Assistant's. See [docs/connections.md](docs/connections.md#aqara).
 
